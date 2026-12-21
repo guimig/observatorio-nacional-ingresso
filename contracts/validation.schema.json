@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:validation:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.validation.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "validation_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "subject_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "result": {
+      "enum": [
+        "STRUCTURE_OK",
+        "BLOCKED"
+      ]
+    },
+    "codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      },
+      "maxItems": 100,
+      "uniqueItems": true
+    },
+    "scientific_approval": {
+      "const": false
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "validation_id",
+    "subject_id",
+    "result",
+    "codes",
+    "scientific_approval"
+  ],
+  "additionalProperties": false
+}

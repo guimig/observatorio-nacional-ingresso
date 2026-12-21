@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:checkpoint:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.operational-checkpoint.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "checkpoint_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "state": {
+      "const": "SYNTHETIC_ONLY"
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "checkpoint_id",
+    "run_id",
+    "digest",
+    "state"
+  ],
+  "additionalProperties": false
+}

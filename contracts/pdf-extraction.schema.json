@@ -1,0 +1,468 @@
+{
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.extraction.pdf.v1-draft"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^SYN-PDF-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "extraction_id": {
+      "type": "string",
+      "pattern": "^SYN-EXTRACTION-PDF-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "content_version": {
+          "const": "0.0.0"
+        },
+        "schema_version": {
+          "const": "1.0-rc11"
+        },
+        "registry_version": {
+          "const": "SYN-VERSION"
+        },
+        "registry_digest": {
+          "const": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+        }
+      },
+      "required": [
+        "content_version",
+        "schema_version",
+        "registry_version",
+        "registry_digest"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string",
+          "pattern": "^SYN-PDF-[A-Z0-9][A-Z0-9-]{0,47}$"
+        },
+        "corpus_version": {
+          "const": "C0-PDF-1"
+        },
+        "catalog_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "artifact_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 26214400
+        },
+        "media_type": {
+          "enum": [
+            "application/pdf",
+            "text/html"
+          ]
+        },
+        "route": {
+          "type": "string",
+          "pattern": "^https://example[.]invalid/pdf/[a-z0-9-]+$"
+        },
+        "logical_context": {
+          "type": "string",
+          "pattern": "^SYN-CONTEXT-PDF-[A-Z0-9][A-Z0-9-]{0,47}$"
+        },
+        "observed_at": {
+          "const": null
+        }
+      },
+      "required": [
+        "fixture_id",
+        "corpus_version",
+        "catalog_digest",
+        "artifact_sha256",
+        "bytes",
+        "media_type",
+        "route",
+        "logical_context",
+        "observed_at"
+      ],
+      "additionalProperties": false
+    },
+    "parser": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": "PDF_TEXT"
+        },
+        "version": {
+          "const": "1.0.0"
+        },
+        "libraries": {
+          "type": "object",
+          "properties": {
+            "pypdf": {
+              "const": "6.21.4"
+            },
+            "pdfplumber": {
+              "const": "0.11.9"
+            },
+            "pdfminer.six": {
+              "const": "20251230"
+            }
+          },
+          "required": [
+            "pypdf",
+            "pdfplumber",
+            "pdfminer.six"
+          ],
+          "additionalProperties": false
+        },
+        "parameters_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "order": {
+          "const": "PARSER_EMISSION"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "libraries",
+        "parameters_digest",
+        "order"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "EXTRACTED",
+        "PARTIAL",
+        "NO_EXTRACTABLE_CONTENT",
+        "BLOCKED"
+      ]
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "width_mpt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2000000
+          },
+          "height_mpt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2000000
+          },
+          "state": {
+            "enum": [
+              "TEXT",
+              "NO_TEXT"
+            ]
+          },
+          "glyph_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4096
+          },
+          "block_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "image_objects": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "required": [
+          "page",
+          "width_mpt",
+          "height_mpt",
+          "state",
+          "glyph_count",
+          "block_count",
+          "image_objects"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 10
+    },
+    "fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fragment_id": {
+            "type": "string",
+            "pattern": "^SYN-PDF-FRAG-[A-Z0-9][A-Z0-9-]{0,47}$"
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "raw": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "role": {
+            "const": "TEXT_BLOCK"
+          },
+          "locator": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "const": "PDF"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              "block": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "glyph_start": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4096
+              },
+              "glyph_end": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4096
+              },
+              "coordinate_system": {
+                "const": "PAGE_TOP_LEFT_MPT"
+              },
+              "bbox_mpt": {
+                "type": "object",
+                "properties": {
+                  "x0": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2000000
+                  },
+                  "top": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2000000
+                  },
+                  "x1": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2000000
+                  },
+                  "bottom": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2000000
+                  }
+                },
+                "required": [
+                  "x0",
+                  "top",
+                  "x1",
+                  "bottom"
+                ],
+                "additionalProperties": false
+              },
+              "order": {
+                "const": "PARSER_EMISSION"
+              }
+            },
+            "required": [
+              "kind",
+              "page",
+              "block",
+              "glyph_start",
+              "glyph_end",
+              "coordinate_system",
+              "bbox_mpt",
+              "order"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "fragment_id",
+          "digest",
+          "raw",
+          "role",
+          "locator"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 100
+    },
+    "candidates": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "diagnostics": {
+      "type": "object",
+      "properties": {
+        "codes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "PDF_HEADER",
+              "PDF_EOF",
+              "PDF_XREF",
+              "PDF_OBJECT_LIMIT",
+              "PDF_PROFILE",
+              "PDF_STREAM_LIMIT",
+              "PDF_FILTER",
+              "PDF_OPERATOR",
+              "PDF_STRUCTURE",
+              "PDF_ENCRYPTED",
+              "PDF_ACTIVE_OR_UNSUPPORTED",
+              "PDF_PAGE_LIMIT",
+              "PDF_ROTATION",
+              "PDF_PAGE_BOX",
+              "PDF_FONT",
+              "PDF_OPERATION_LIMIT",
+              "PDF_MALFORMED",
+              "PDF_GLYPH_GEOMETRY",
+              "PDF_GLYPH_TEXT",
+              "PDF_PAGE_MISMATCH",
+              "PDF_GLYPH_LIMIT",
+              "PDF_BLOCK_LIMIT",
+              "PDF_IMAGE_LIMIT",
+              "PDF_TEXT_PARSE",
+              "PAGE_IMAGE_NO_TEXT",
+              "PAGE_NO_TEXT",
+              "CLASSIFICATION_BLOCKED",
+              "CATEGORY_BLOCKED",
+              "INPUT_BYTE_LIMIT",
+              "PROFILE_MISMATCH",
+              "LITERAL_LIMIT",
+              "ENVELOPE_LIMIT",
+              "INPUT_LIMIT",
+              "TEXT_LIMIT_OR_CONTROL",
+              "FORMULA_LIKE_TEXT",
+              "SENSITIVE_PATTERN"
+            ]
+          },
+          "uniqueItems": true,
+          "maxItems": 36
+        },
+        "emitted_pages": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "text_pages": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "no_text_pages": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "glyph_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4096
+        },
+        "block_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "blocked_document": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "codes",
+        "emitted_pages",
+        "text_pages",
+        "no_text_pages",
+        "glyph_count",
+        "block_count",
+        "blocked_document"
+      ],
+      "additionalProperties": false
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "synthetic": {
+          "const": true
+        },
+        "classification": {
+          "const": "C0"
+        },
+        "canApply": {
+          "const": false
+        },
+        "scientific_approval": {
+          "const": false
+        },
+        "publicReleaseAuthorized": {
+          "const": false
+        },
+        "scientific_write": {
+          "const": false
+        },
+        "network_requests": {
+          "const": 0
+        },
+        "human_review_required": {
+          "const": true
+        },
+        "ocr_performed": {
+          "const": false
+        }
+      },
+      "required": [
+        "synthetic",
+        "classification",
+        "canApply",
+        "scientific_approval",
+        "publicReleaseAuthorized",
+        "scientific_write",
+        "network_requests",
+        "human_review_required",
+        "ocr_performed"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "contract",
+    "case_id",
+    "extraction_id",
+    "reference",
+    "source",
+    "parser",
+    "status",
+    "pages",
+    "fragments",
+    "candidates",
+    "diagnostics",
+    "flags"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp08:pdf-extraction:draft1"
+}

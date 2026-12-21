@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:evidence:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.evidence.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "document_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "enum": [
+            "Documentos",
+            "Evidencias",
+            "Processos",
+            "Ofertas",
+            "Campi",
+            "Cursos",
+            "Cotas_modalidade",
+            "Demanda_modalidade",
+            "Documento_relacao",
+            "Evidencia_alvo"
+          ]
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      },
+      "required": [
+        "table",
+        "record_id",
+        "field"
+      ],
+      "additionalProperties": false
+    },
+    "raw": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "normalized": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "locator": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "quality": {
+      "enum": [
+        "QD01",
+        "QD02",
+        "QD03",
+        "QD04",
+        "QD05",
+        "QD06",
+        "QD07",
+        "QD08",
+        "QD09",
+        "QD10",
+        "QD11",
+        "QD12"
+      ]
+    },
+    "document_level": {
+      "enum": [
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "limitation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "evidence_id",
+    "document_id",
+    "target",
+    "raw",
+    "normalized",
+    "locator",
+    "quality",
+    "document_level",
+    "scope",
+    "limitation"
+  ],
+  "additionalProperties": false
+}

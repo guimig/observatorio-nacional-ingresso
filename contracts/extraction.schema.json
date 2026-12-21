@@ -1,0 +1,510 @@
+{
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.extraction.v1-draft"
+    },
+    "extraction_id": {
+      "type": "string",
+      "pattern": "^SYN-EXTRACTION-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^SYN-CASE-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "content_version": {
+          "const": "0.0.0"
+        },
+        "schema_version": {
+          "const": "1.0-rc11"
+        },
+        "registry_version": {
+          "const": "SYN-VERSION"
+        },
+        "registry_digest": {
+          "const": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+        }
+      },
+      "required": [
+        "content_version",
+        "schema_version",
+        "registry_version",
+        "registry_digest"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string",
+          "pattern": "^SYN-CASE-[A-Z0-9][A-Z0-9-]{0,47}$"
+        },
+        "corpus_version": {
+          "const": "C0-EXTRACTION-1"
+        },
+        "catalog_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "artifact_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 26214400
+        },
+        "media_type": {
+          "enum": [
+            "text/html",
+            "text/csv"
+          ]
+        },
+        "route": {
+          "type": "string",
+          "pattern": "^https://example[.]invalid/[a-z0-9-]+$"
+        },
+        "logical_context": {
+          "type": "string",
+          "pattern": "^SYN-CONTEXT-[A-Z0-9][A-Z0-9-]{0,47}$"
+        },
+        "observed_at": {
+          "const": null
+        }
+      },
+      "required": [
+        "fixture_id",
+        "corpus_version",
+        "catalog_digest",
+        "artifact_sha256",
+        "bytes",
+        "media_type",
+        "route",
+        "logical_context",
+        "observed_at"
+      ],
+      "additionalProperties": false
+    },
+    "parser": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "enum": [
+            "HTML",
+            "CSV"
+          ]
+        },
+        "version": {
+          "const": "1.0.0"
+        },
+        "parameters_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "parameters_digest"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "EXTRACTED",
+        "PARTIAL",
+        "NO_EXTRACTABLE_CONTENT",
+        "BLOCKED"
+      ]
+    },
+    "fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fragment_id": {
+            "type": "string",
+            "pattern": "^SYN-FRAG-[A-Z0-9][A-Z0-9-]{0,47}$"
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "raw": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "locator": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "HTML"
+                  },
+                  "table": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  },
+                  "row": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  },
+                  "column": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "segment": {
+                    "const": 1
+                  },
+                  "char_start": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65536
+                  },
+                  "char_end": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 65536
+                  }
+                },
+                "required": [
+                  "kind",
+                  "table",
+                  "row",
+                  "column",
+                  "segment",
+                  "char_start",
+                  "char_end"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "CSV"
+                  },
+                  "record": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20
+                  },
+                  "line_start": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 65536
+                  },
+                  "line_end": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 65536
+                  },
+                  "column": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "header": {
+                    "type": "string",
+                    "maxLength": 512
+                  }
+                },
+                "required": [
+                  "kind",
+                  "record",
+                  "line_start",
+                  "line_end",
+                  "column",
+                  "header"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "role": {
+            "enum": [
+              "HEADER",
+              "DATA"
+            ]
+          }
+        },
+        "required": [
+          "fragment_id",
+          "digest",
+          "raw",
+          "locator",
+          "role"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 100
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fragment_id": {
+            "type": "string",
+            "pattern": "^SYN-FRAG-[A-Z0-9][A-Z0-9-]{0,47}$"
+          },
+          "fragment_digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "artifact_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "target": {
+            "type": "object",
+            "properties": {
+              "table": {
+                "enum": [
+                  "Documentos",
+                  "Evidencias",
+                  "Processos",
+                  "Ofertas",
+                  "Campi",
+                  "Cursos",
+                  "Cotas_modalidade",
+                  "Demanda_modalidade",
+                  "Documento_relacao",
+                  "Evidencia_alvo"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^SYN-ALVO-[A-Z0-9][A-Z0-9-]{0,47}$"
+              },
+              "field": {
+                "type": "string",
+                "maxLength": 512
+              }
+            },
+            "required": [
+              "table",
+              "record_id",
+              "field"
+            ],
+            "additionalProperties": false
+          },
+          "raw": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "typed_candidate": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              {
+                "type": "string",
+                "maxLength": 512
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "quality": {
+            "const": "QD06"
+          },
+          "document_level": {
+            "const": null
+          },
+          "reason": {
+            "enum": [
+              "TYPED_PENDING",
+              "EMPTY_LITERAL",
+              "DASH_LITERAL",
+              "UNPARSED_LITERAL"
+            ]
+          },
+          "limitation": {
+            "const": "SINTATICO_C0_SEM_VALIDACAO_CIENTIFICA"
+          }
+        },
+        "required": [
+          "fragment_id",
+          "fragment_digest",
+          "artifact_sha256",
+          "target",
+          "raw",
+          "typed_candidate",
+          "unit",
+          "scope",
+          "quality",
+          "document_level",
+          "reason",
+          "limitation"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 25
+    },
+    "diagnostics": {
+      "type": "object",
+      "properties": {
+        "codes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "BOM_UTF8",
+              "OUTSIDE_TEXT_IGNORED",
+              "NO_CONTENT",
+              "UTF8_INVALID",
+              "ROW_LIMIT",
+              "COLUMN_LIMIT",
+              "FRAGMENT_LIMIT",
+              "CANDIDATE_LIMIT",
+              "LITERAL_LIMIT",
+              "INPUT_BYTE_LIMIT",
+              "ENVELOPE_LIMIT",
+              "INPUT_LIMIT",
+              "TEXT_LIMIT_OR_CONTROL",
+              "FORMULA_LIKE_TEXT",
+              "SENSITIVE_PATTERN",
+              "HTML_STRUCTURE",
+              "HTML_FORBIDDEN",
+              "CSV_QUOTING",
+              "CSV_STRUCTURE",
+              "PROFILE_MISMATCH",
+              "CLASSIFICATION_BLOCKED",
+              "CATEGORY_BLOCKED",
+              "UNKNOWN_FIELD",
+              "FIELD_TYPE",
+              "FIELD_DOMAIN",
+              "LOCATOR_MISSING"
+            ]
+          },
+          "uniqueItems": true,
+          "maxItems": 26
+        },
+        "extracted_fragments": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "candidate_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 25
+        },
+        "outside_text_segments": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65536
+        },
+        "rejected_mappings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 25
+        },
+        "blocked_document": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "codes",
+        "extracted_fragments",
+        "candidate_count",
+        "outside_text_segments",
+        "rejected_mappings",
+        "blocked_document"
+      ],
+      "additionalProperties": false
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "synthetic": {
+          "const": true
+        },
+        "classification": {
+          "const": "C0"
+        },
+        "canApply": {
+          "const": false
+        },
+        "scientific_approval": {
+          "const": false
+        },
+        "publicReleaseAuthorized": {
+          "const": false
+        },
+        "scientific_write": {
+          "const": false
+        },
+        "network_requests": {
+          "const": 0
+        },
+        "human_review_required": {
+          "const": true
+        }
+      },
+      "required": [
+        "synthetic",
+        "classification",
+        "canApply",
+        "scientific_approval",
+        "publicReleaseAuthorized",
+        "scientific_write",
+        "network_requests",
+        "human_review_required"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "contract",
+    "extraction_id",
+    "case_id",
+    "reference",
+    "source",
+    "parser",
+    "status",
+    "fragments",
+    "candidates",
+    "diagnostics",
+    "flags"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp07:extraction:draft1"
+}

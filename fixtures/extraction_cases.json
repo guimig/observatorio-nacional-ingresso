@@ -1,0 +1,1644 @@
+{
+  "cases": {
+    "SYN-CASE-BLOCK-CATEGORY": {
+      "bytes": 19,
+      "category": "DENIED_CATEGORY",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-BLOCK-CATEGORY",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/block-category",
+      "sha256": "dae25aa1e44f3a757107fab2ff1712777ea124ec4b687ae94739aa329c1b6ff2"
+    },
+    "SYN-CASE-BLOCK-CLASS": {
+      "bytes": 19,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "DENIED",
+      "logical_context": "SYN-CONTEXT-BLOCK-CLASS",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/block-class",
+      "sha256": "dae25aa1e44f3a757107fab2ff1712777ea124ec4b687ae94739aa329c1b6ff2"
+    },
+    "SYN-CASE-CSV-AMBIG": {
+      "bytes": 40,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-AMBIG",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-4",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-ambig",
+      "sha256": "51fa0bf48a5ffcdfd262a30f5941c850919823896a8a15eecec659ba28ed106d"
+    },
+    "SYN-CASE-CSV-BAD-QUOTE": {
+      "bytes": 25,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BAD-QUOTE",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-bad-quote",
+      "sha256": "d040368a3174c1190bdb781bcc14549a471bf70729783aa0e41bba211be6cb8a"
+    },
+    "SYN-CASE-CSV-BARE-QUOTE": {
+      "bytes": 25,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BARE-QUOTE",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-bare-quote",
+      "sha256": "edbdbfdb4dc848899952c79db888fb13231cbac5f35923664ea39ff743133d5a"
+    },
+    "SYN-CASE-CSV-BASIC": {
+      "bytes": 40,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BASIC",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-basic",
+      "sha256": "f927f53158cb913ba504c3c59d0857fa538f8f6ca462667dfb0a1fa26df1c534"
+    },
+    "SYN-CASE-CSV-BIG": {
+      "bytes": 28,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BIG",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-big",
+      "sha256": "9a3c59c59354cbc13952a8c4b3f2a6865f31e9e1ee0dc13eb1853ddf4d228e51"
+    },
+    "SYN-CASE-CSV-BOM": {
+      "bytes": 43,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BOM",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-bom",
+      "sha256": "5caa8a0a532dff514e6d86dfddea3d4df928edb565fa4f523deb0c889571da69"
+    },
+    "SYN-CASE-CSV-BOUNDARY": {
+      "bytes": 41,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-BOUNDARY",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-boundary",
+      "sha256": "646dc104cf9099fd29d0edcd80c786ad306efdb7bc30115cc717d829327b3cca"
+    },
+    "SYN-CASE-CSV-COUNT-BOUNDARY": {
+      "bytes": 13,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-COUNT-BOUNDARY",
+      "mappings": [
+        {
+          "column": 1,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-count-boundary",
+      "sha256": "b42bb365c3d8d5475aaf8c4b6dff849bf73c41228fcc352c483cf3d40dced37c"
+    },
+    "SYN-CASE-CSV-CRLF": {
+      "bytes": 28,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-CRLF",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-crlf",
+      "sha256": "45734ef5953f9014e3af208380611416c5f304587d095a5cdd5a8304706ca3f9"
+    },
+    "SYN-CASE-CSV-DUP-HEADER": {
+      "bytes": 8,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-DUP-HEADER",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-dup-header",
+      "sha256": "9bea52c7448db8b0f163860ea6c458372ec2d48865fd14e633f5b0152b2cab80"
+    },
+    "SYN-CASE-CSV-EMPTY": {
+      "bytes": 0,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-EMPTY",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-empty",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "SYN-CASE-CSV-FORMULA": {
+      "bytes": 7,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-FORMULA",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-formula",
+      "sha256": "fe4c2913b8f0c19e8dbc0829f95dedb36c6da46fec12b2e8bd35875fd1814a63"
+    },
+    "SYN-CASE-CSV-INVALID": {
+      "bytes": 4,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-INVALID",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-invalid",
+      "sha256": "0f764907ef5e7ab356423e9f75af6e9570345ed7633163236e007efc48901b7a"
+    },
+    "SYN-CASE-CSV-LONG": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-LONG",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-long",
+      "sha256": "5ad0f343fd84a37140100c25e4df174e851bd4d9dd4d3eceaba028f87ad080d7"
+    },
+    "SYN-CASE-CSV-MEDIA": {
+      "bytes": 40,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-MEDIA",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-media",
+      "sha256": "f927f53158cb913ba504c3c59d0857fa538f8f6ca462667dfb0a1fa26df1c534"
+    },
+    "SYN-CASE-CSV-MIRROR": {
+      "bytes": 40,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-MIRROR",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-mirror",
+      "sha256": "f927f53158cb913ba504c3c59d0857fa538f8f6ca462667dfb0a1fa26df1c534"
+    },
+    "SYN-CASE-CSV-MULTILINE": {
+      "bytes": 28,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-MULTILINE",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-multiline",
+      "sha256": "d963427560929e980b54c6d140782412a4a1195ebb0d867236a7bb0200d586ac"
+    },
+    "SYN-CASE-CSV-NEG": {
+      "bytes": 20,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-NEG",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-neg",
+      "sha256": "3979a33ea3e7263f1508c602e3ab8fdc903ae77be646863830f05770063a57e4"
+    },
+    "SYN-CASE-CSV-NULLS": {
+      "bytes": 34,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-NULLS",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-4",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-nulls",
+      "sha256": "e6014fb0f321d6201d7e53d57b3cc017659555ca407dceb48c882ac0f5ab4b88"
+    },
+    "SYN-CASE-CSV-QUOTE": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-QUOTE",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-quote",
+      "sha256": "cb8079626a966d99cd583bad980b103bba11c34041c095f4ce53ef041a969a4a"
+    },
+    "SYN-CASE-CSV-SEMICOLON": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-SEMICOLON",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "bbfe3dc56ff62a15c672c30ed1e45ebda73d4848a78d639899fc7c49d548e6e7",
+      "profile": {
+        "dialect": ";",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-semicolon",
+      "sha256": "5020aec50638ff48549d2ef17824873e4b55c87449dd42a7cd8a45eed8c40d07"
+    },
+    "SYN-CASE-CSV-SHORT": {
+      "bytes": 22,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-SHORT",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-short",
+      "sha256": "52130b4fc8dce59e47c5fb39c188dcae4139d1bd4f40980a52e1bba822080042"
+    },
+    "SYN-CASE-CSV-TARGET": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-TARGET",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "campo_inexistente",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-target",
+      "sha256": "e51dfad39254f4c35e08411f85d95275010be32317aee3bf40b725f19391bbd6"
+    },
+    "SYN-CASE-CSV-TARGET-OUTSIDE": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-TARGET-OUTSIDE",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Indicadores"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-target-outside",
+      "sha256": "e51dfad39254f4c35e08411f85d95275010be32317aee3bf40b725f19391bbd6"
+    },
+    "SYN-CASE-CSV-TARGET-TYPE": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-TARGET-TYPE",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "TEXT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": null
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-target-type",
+      "sha256": "e51dfad39254f4c35e08411f85d95275010be32317aee3bf40b725f19391bbd6"
+    },
+    "SYN-CASE-CSV-TEXT-BOUNDARY": {
+      "bytes": 515,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-CSV-TEXT-BOUNDARY",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/csv-text-boundary",
+      "sha256": "25bb847d9d8ffd7bf699ec4329b69522b31297fbfafa0f9ee820bdb8ccbcd747"
+    },
+    "SYN-CASE-HTML-ATTR": {
+      "bytes": 43,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-ATTR",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-attr",
+      "sha256": "57f6eca706e50c1f53bfcd1719d0ddbb3a26411088103aadb240842cce9466e5"
+    },
+    "SYN-CASE-HTML-BAD-MARKUP": {
+      "bytes": 35,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-BAD-MARKUP",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-bad-markup",
+      "sha256": "6f2473038a75162003d6a2870d931202a2239983fbb85a876b79e621cd6ae0f5"
+    },
+    "SYN-CASE-HTML-BASIC": {
+      "bytes": 130,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-BASIC",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-basic",
+      "sha256": "f88659db2f1ee7c8a31e33ba9fc6f200a3c6f099c472929be78fd569302227b2"
+    },
+    "SYN-CASE-HTML-BROKEN": {
+      "bytes": 29,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-BROKEN",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-broken",
+      "sha256": "99b83a5cc08664a109d451eceb74aecc7b30467c2739aa96e1924dee73ade81c"
+    },
+    "SYN-CASE-HTML-COLSPAN": {
+      "bytes": 46,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-COLSPAN",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-colspan",
+      "sha256": "c54ce9139b738b5fbc57af5d28e5db1a589fcf01806f7e5fbc9cafa207a80613"
+    },
+    "SYN-CASE-HTML-COMMENT": {
+      "bytes": 44,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-COMMENT",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-comment",
+      "sha256": "9abc8a9cd8fe0d400245a46a3b1a002b53318d0ecc91c7fd3ea4d537d00721db"
+    },
+    "SYN-CASE-HTML-ENTITY": {
+      "bytes": 77,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-ENTITY",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-entity",
+      "sha256": "cff9d6fd4d871ed66ace1614e07cbdaee4c257b33c133c25ba9a6cb6b32e9c64"
+    },
+    "SYN-CASE-HTML-HEADER": {
+      "bytes": 61,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-HEADER",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-header",
+      "sha256": "de38461c6799e210644d8ba178f94522f0f6033e0bf4ae2cf7fdc8b1b9dc6a58"
+    },
+    "SYN-CASE-HTML-IFRAME": {
+      "bytes": 17,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-IFRAME",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-iframe",
+      "sha256": "b3188b07601172a44ad836105c52b5c3c842ab8a36c2721db8f02d9f8c440125"
+    },
+    "SYN-CASE-HTML-LAYOUT": {
+      "bytes": 168,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-LAYOUT",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-layout",
+      "sha256": "aa60c9ae6999de688295fe66b615f1859563df51f235c9c727aa6c3123b830fb"
+    },
+    "SYN-CASE-HTML-LINK": {
+      "bytes": 45,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-LINK",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-link",
+      "sha256": "fe4189c59e441cbf3a17067b233aa6213981f7278ad6ce8c72408ea374da6981"
+    },
+    "SYN-CASE-HTML-MULTI": {
+      "bytes": 69,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-MULTI",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-multi",
+      "sha256": "998e66c57f7c13a93a7ce11579f721879d1ab6ee647f09592700d52118aefd6c"
+    },
+    "SYN-CASE-HTML-NESTED": {
+      "bytes": 67,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-NESTED",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-nested",
+      "sha256": "9e6649d4d6925f37faa0a275cd37b504172c2970cfdbad4983f7282a6bc44d07"
+    },
+    "SYN-CASE-HTML-NO-HEADER": {
+      "bytes": 53,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-NO-HEADER",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-no-header",
+      "sha256": "5bedf314bcc0d1798f221d505088487bd62395992ddfdaba0d24c57dd7423074"
+    },
+    "SYN-CASE-HTML-NO-TABLE": {
+      "bytes": 16,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-NO-TABLE",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-no-table",
+      "sha256": "21a07fcf01f2035b9f98c948a1c712d387a66a5e34b6a23f4234a3f4aa71c993"
+    },
+    "SYN-CASE-HTML-SCRIPT": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-SCRIPT",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-script",
+      "sha256": "a7326b921cde3c968a6a3fae678081e7068e357c7cd9f5021bf6ea213de13e2f"
+    },
+    "SYN-CASE-HTML-SPAN": {
+      "bytes": 46,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-SPAN",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-span",
+      "sha256": "7428c182a08ee84c13e99acecf5f3dac3b235b203f8cfe30eb146c81f15cc4ca"
+    },
+    "SYN-CASE-HTML-STYLE": {
+      "bytes": 18,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-HTML-STYLE",
+      "mappings": [],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/html-style",
+      "sha256": "71c9b102e5d594f6d818d23d03b53730e04fe75a266a12ed78beb0cae7e5f58f"
+    },
+    "SYN-CASE-LIMIT-BYTES": {
+      "bytes": 65537,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-BYTES",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-bytes",
+      "sha256": "ac72112c832fa4683b15ebff51a8f5f2ca08226c0d59bdb9ac739c2cdc28a05c"
+    },
+    "SYN-CASE-LIMIT-CAND": {
+      "bytes": 110,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-CAND",
+      "mappings": [
+        {
+          "column": 1,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-1",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 3,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-3",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 4,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-4",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 5,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-5",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 6,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-6",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 7,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-7",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 8,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-8",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 9,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-9",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 10,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-10",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 1,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-11",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-12",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 3,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-13",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 4,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-14",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 5,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-15",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 6,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-16",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 7,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-17",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 8,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-18",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 9,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-19",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 10,
+          "kind": "COUNT",
+          "row": 3,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-20",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 1,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-21",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-22",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 3,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-23",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 4,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-24",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 5,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-25",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 6,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-26",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 7,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-27",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 8,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-28",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 9,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-29",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 10,
+          "kind": "COUNT",
+          "row": 4,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-30",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-cand",
+      "sha256": "07f99980cd1854df0010b1f848cb203708091a755b584831b700827b2554a9dc"
+    },
+    "SYN-CASE-LIMIT-COLS": {
+      "bytes": 56,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-COLS",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-cols",
+      "sha256": "a6cca4d8c80842c3932672423ce4c743c8d848fd09a6c6a38bd1e2fe92d685e7"
+    },
+    "SYN-CASE-LIMIT-FRAG": {
+      "bytes": 230,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-FRAG",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-frag",
+      "sha256": "dbd3ea6d031adc8b121c8b050ff9faa7df62391710a9d5ebe5caf4cb05108933"
+    },
+    "SYN-CASE-LIMIT-JSON": {
+      "bytes": 51280,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-JSON",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-json",
+      "sha256": "6dae7cea3e3fac142db911be0b294da6bae3222c4917b6bbde77654cb36f3bad"
+    },
+    "SYN-CASE-LIMIT-ROWS": {
+      "bytes": 43,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-ROWS",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-rows",
+      "sha256": "40beecce0f18f72f93fe90db3dcccee6dc51435714719e7f92eef69a3f1daf8f"
+    },
+    "SYN-CASE-LIMIT-TEXT": {
+      "bytes": 516,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LIMIT-TEXT",
+      "mappings": [],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/limit-text",
+      "sha256": "4c4cbacab94eb696f8d8642d2f091ef1b2f27cf9886aba2954b8e739eac065b1"
+    },
+    "SYN-CASE-LOC-BLOCKED": {
+      "bytes": 0,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LOC-BLOCKED",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/html",
+      "observed_at": null,
+      "parameters_digest": "153df573f651bbf4aacea2a8bf743a930653e9875a0a391031a59506ba6f785c",
+      "profile": {
+        "dialect": null,
+        "format": "HTML",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/loc-blocked",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "SYN-CASE-LOC-PARTIAL": {
+      "bytes": 26,
+      "category": "AGGREGATE_FIXTURE",
+      "classification": "C0",
+      "logical_context": "SYN-CONTEXT-LOC-PARTIAL",
+      "mappings": [
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 2,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-2",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        },
+        {
+          "column": 2,
+          "kind": "COUNT",
+          "row": 9,
+          "scope": "SYN-ESCOPO-C0",
+          "table_index": 1,
+          "target": {
+            "field": "quantidade_vagas",
+            "record_id": "SYN-ALVO-9",
+            "table": "Ofertas"
+          },
+          "unit": "vagas"
+        }
+      ],
+      "media_type": "text/csv",
+      "observed_at": null,
+      "parameters_digest": "df769d4c2585405820ba9a452fd0392abc043b03e5e9a20a489bab083cc5ccd8",
+      "profile": {
+        "dialect": ",",
+        "format": "CSV",
+        "profile_version": "1"
+      },
+      "route": "https://example.invalid/loc-partial",
+      "sha256": "e51dfad39254f4c35e08411f85d95275010be32317aee3bf40b725f19391bbd6"
+    }
+  },
+  "corpus_version": "C0-EXTRACTION-1"
+}

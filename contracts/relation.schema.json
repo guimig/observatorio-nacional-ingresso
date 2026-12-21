@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:relation:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.relation.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "relation_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "origin_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "destination_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "relation_type": {
+      "enum": [
+        "RETIFICA_PARCIAL",
+        "VERSAO_POSTERIOR",
+        "ANEXO",
+        "DIVERGENCIA",
+        "REPUBLICACAO"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "relation_id",
+    "origin_id",
+    "destination_id",
+    "relation_type",
+    "scope"
+  ],
+  "additionalProperties": false
+}

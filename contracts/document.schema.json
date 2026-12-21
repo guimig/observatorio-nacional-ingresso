@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:document:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.document.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "document_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^https://example\\.invalid/[a-zA-Z0-9/_-]{1,100}$"
+    },
+    "media_type": {
+      "enum": [
+        "application/pdf",
+        "text/html",
+        "text/csv",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ]
+    },
+    "document_kind": {
+      "enum": [
+        "EDITAL",
+        "RETIFICACAO",
+        "PPC",
+        "OUTRO"
+      ]
+    },
+    "classification_status": {
+      "const": "SYNTHETIC_ONLY"
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "document_id",
+    "sha256",
+    "source",
+    "media_type",
+    "document_kind",
+    "classification_status"
+  ],
+  "additionalProperties": false
+}

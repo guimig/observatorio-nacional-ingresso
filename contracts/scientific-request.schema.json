@@ -1,0 +1,4267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:scientific-request:v1-draft",
+  "type": "object",
+  "properties": {
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "const": "0.0.0"
+        },
+        "schema": {
+          "const": "1.0-rc11"
+        },
+        "version": {
+          "const": "SYN-VERSION"
+        }
+      },
+      "required": [
+        "content",
+        "schema",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "metric": {
+      "enum": [
+        "MT001",
+        "MT002",
+        "MT003",
+        "MT004",
+        "MT005",
+        "MT006",
+        "MT007",
+        "MT008",
+        "MT009",
+        "MT010",
+        "MT011",
+        "MT012",
+        "MT013",
+        "MT014",
+        "MT015",
+        "MT016",
+        "MT017",
+        "MT018",
+        "MT019",
+        "MT020",
+        "MT021",
+        "MT022",
+        "MT023",
+        "MT024",
+        "MT025",
+        "MT026",
+        "MT027",
+        "MT028",
+        "MT029",
+        "MT030",
+        "MT031",
+        "MT032",
+        "MT033",
+        "MT034",
+        "MT035",
+        "MT036",
+        "MT037",
+        "MT038",
+        "MT039",
+        "MT040",
+        "MT041",
+        "MT042",
+        "MT043",
+        "MT044",
+        "MT045",
+        "MT046",
+        "MT047",
+        "MT048",
+        "MT049",
+        "MT050",
+        "MT051",
+        "MT052",
+        "MT053",
+        "MT054",
+        "MT055",
+        "MT056",
+        "MT057",
+        "MT058",
+        "MT059",
+        "MT060",
+        "MT061",
+        "MT062",
+        "MT063",
+        "MT064",
+        "MT065",
+        "MT066",
+        "MT067",
+        "MT068",
+        "MT069",
+        "MT070",
+        "MT071",
+        "MT072",
+        "MT073",
+        "MT074",
+        "MT075",
+        "MT076",
+        "MT077",
+        "MT078",
+        "MT079",
+        "MT080",
+        "MT081",
+        "MT082",
+        "MT083",
+        "MT084",
+        "MT085"
+      ]
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 25,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+          },
+          "metric": {
+            "enum": [
+              "MT001",
+              "MT002",
+              "MT003",
+              "MT004",
+              "MT005",
+              "MT006",
+              "MT007",
+              "MT008",
+              "MT009",
+              "MT010",
+              "MT011",
+              "MT012",
+              "MT013",
+              "MT014",
+              "MT015",
+              "MT016",
+              "MT017",
+              "MT018",
+              "MT019",
+              "MT020",
+              "MT021",
+              "MT022",
+              "MT023",
+              "MT024",
+              "MT025",
+              "MT026",
+              "MT027",
+              "MT028",
+              "MT029",
+              "MT030",
+              "MT031",
+              "MT032",
+              "MT033",
+              "MT034",
+              "MT035",
+              "MT036",
+              "MT037",
+              "MT038",
+              "MT039",
+              "MT040",
+              "MT041",
+              "MT042",
+              "MT043",
+              "MT044",
+              "MT045",
+              "MT046",
+              "MT047",
+              "MT048",
+              "MT049",
+              "MT050",
+              "MT051",
+              "MT052",
+              "MT053",
+              "MT054",
+              "MT055",
+              "MT056",
+              "MT057",
+              "MT058",
+              "MT059",
+              "MT060",
+              "MT061",
+              "MT062",
+              "MT063",
+              "MT064",
+              "MT065",
+              "MT066",
+              "MT067",
+              "MT068",
+              "MT069",
+              "MT070",
+              "MT071",
+              "MT072",
+              "MT073",
+              "MT074",
+              "MT075",
+              "MT076",
+              "MT077",
+              "MT078",
+              "MT079",
+              "MT080",
+              "MT081",
+              "MT082",
+              "MT083",
+              "MT084",
+              "MT085"
+            ]
+          },
+          "unit": {
+            "enum": [
+              "BRL",
+              "BRL/mês",
+              "candidatos",
+              "candidatos/vaga",
+              "coeficiente",
+              "desvios-padrão Saeb",
+              "horas",
+              "inscritos/vaga",
+              "inscrições",
+              "inscrições/vaga",
+              "matrículas",
+              "pessoas",
+              "pontos Enem",
+              "proporção",
+              "vagas"
+            ]
+          },
+          "quality": {
+            "enum": [
+              "QD01",
+              "QD02",
+              "QD03",
+              "QD04",
+              "QD05",
+              "QD06",
+              "QD07",
+              "QD08",
+              "QD09",
+              "QD10",
+              "QD11",
+              "QD12"
+            ]
+          },
+          "nature": {
+            "enum": [
+              "PUBLICADO",
+              "CALCULO_PROPRIO",
+              "ESTUDO_PUBLICADO"
+            ]
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^-?(?:0|[1-9][0-9]{0,8})(?:\\.[0-9]{1,6})?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "numerator": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^-?(?:0|[1-9][0-9]{0,8})(?:\\.[0-9]{1,6})?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "denominator": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^-?(?:0|[1-9][0-9]{0,8})(?:\\.[0-9]{1,6})?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "zero_explicit": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+          },
+          "evidence": {
+            "type": "string",
+            "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "guards": {
+            "type": "object",
+            "properties": {
+              "ALVO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "ANO_BASE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "CAMPUS": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "CRITERIO_CONCLUSAO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "CURSO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "DEFINICAO_DESFECHO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "DEFINICAO_ELEGIBILIDADE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "DOCUMENTO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "EDICAO_PNP": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "ELEGIBILIDADE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "ESTOQUE_NA_DATA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "ETAPA_PROVA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "FICHA_METODOLOGICA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "GRUPO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "HORIZONTE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "JANELA_TRANSICAO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_COORTE_OU_JANELA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_DATA_CORTE_COMPATIVEL": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_DEFINICAO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_ETAPA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_METRICA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MESMA_UNIDADE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MODALIDADE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MODALIDADE_E_VIGENCIA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "MODELO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "PARTICAO_EXCLUSIVA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "POPULACAO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "PROGRAMA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "RECORTE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "REFERENCIA_POPULACAO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "SERIE": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "TERRITORIO": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "UNIVERSOS_DISJUNTOS": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "UNIVERSO_CANDIDATOS": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "VAGAS_VIGENTES": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "VERSAO_APLICAVEL": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "VIGENCIA": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+                  }
+                },
+                "required": [
+                  "value",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+            },
+            "uniqueItems": true,
+            "maxItems": 100
+          },
+          "grain": {
+            "enum": [
+              "DETAIL",
+              "TOTAL",
+              "INDIVIDUAL"
+            ]
+          },
+          "scope_proof": {
+            "type": "string",
+            "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+          },
+          "semantic_proof": {
+            "type": "string",
+            "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+          },
+          "denominator_proof": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "metric",
+          "unit",
+          "quality",
+          "nature",
+          "value",
+          "numerator",
+          "denominator",
+          "zero_explicit",
+          "source",
+          "evidence",
+          "date",
+          "guards",
+          "members",
+          "grain",
+          "scope_proof",
+          "semantic_proof",
+          "denominator_proof"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "synthetic",
+    "classification",
+    "canApply",
+    "reference",
+    "metric",
+    "rows"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT001"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT001"
+                },
+                "unit": {
+                  "const": "vagas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT002"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT002"
+                },
+                "unit": {
+                  "const": "vagas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT003"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT003"
+                },
+                "unit": {
+                  "const": "inscrições"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT004"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT004"
+                },
+                "unit": {
+                  "const": "inscrições"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT005"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT005"
+                },
+                "unit": {
+                  "const": "pessoas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT006"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT006"
+                },
+                "unit": {
+                  "const": "inscrições"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT007"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT007"
+                },
+                "unit": {
+                  "const": "inscrições"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT008"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT008"
+                },
+                "unit": {
+                  "const": "candidatos"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT009"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT009"
+                },
+                "unit": {
+                  "const": "candidatos"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT010"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT010"
+                },
+                "unit": {
+                  "const": "candidatos"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT011"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT011"
+                },
+                "unit": {
+                  "const": "candidatos"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT012"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT012"
+                },
+                "unit": {
+                  "const": "candidatos"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT013"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT013"
+                },
+                "unit": {
+                  "const": "matrículas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT014"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT014"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "ESTOQUE_NA_DATA",
+                    "VAGAS_VIGENTES"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT015"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT015"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT016"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT016"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT017"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT017"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT018"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT018"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT019"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT019"
+                },
+                "unit": {
+                  "const": "vagas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT020"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT020"
+                },
+                "unit": {
+                  "const": "horas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT021"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT021"
+                },
+                "unit": {
+                  "const": "BRL/mês"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT022"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT022"
+                },
+                "unit": {
+                  "const": "BRL"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT023"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT023"
+                },
+                "unit": {
+                  "const": "vagas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "MODALIDADE_E_VIGENCIA",
+                    "PARTICAO_EXCLUSIVA"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT024"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT024"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT025"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT025"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT026"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT026"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "EDICAO_PNP",
+                    "ANO_BASE",
+                    "FICHA_METODOLOGICA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT027"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT027"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "EDICAO_PNP",
+                    "ANO_BASE",
+                    "FICHA_METODOLOGICA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT028"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT028"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "EDICAO_PNP",
+                    "ANO_BASE",
+                    "FICHA_METODOLOGICA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT029"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT029"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "EDICAO_PNP",
+                    "ANO_BASE",
+                    "FICHA_METODOLOGICA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT030"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT030"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "EDICAO_PNP",
+                    "ANO_BASE",
+                    "FICHA_METODOLOGICA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT031"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT031"
+                },
+                "unit": {
+                  "const": "candidatos/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT032"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT032"
+                },
+                "unit": {
+                  "const": "candidatos/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT033"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT033"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT034"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT034"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT035"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT035"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT036"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT036"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT037"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT037"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT038"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT038"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT039"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT039"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT040"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT040"
+                },
+                "unit": {
+                  "const": "inscrições/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT041"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT041"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT042"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT042"
+                },
+                "unit": {
+                  "const": "matrículas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT043"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT043"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT044"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT044"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT045"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT045"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT046"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT046"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT047"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT047"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT048"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT048"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT049"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT049"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT050"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT050"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT051"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT051"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT052"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT052"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT053"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT053"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT054"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT054"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT055"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT055"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT056"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT056"
+                },
+                "unit": {
+                  "const": "coeficiente"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT057"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT057"
+                },
+                "unit": {
+                  "const": "coeficiente"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT058"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT058"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT059"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT059"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT060"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT060"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT061"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT061"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT062"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT062"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "HORIZONTE",
+                    "DEFINICAO_DESFECHO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT063"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT063"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "HORIZONTE",
+                    "DEFINICAO_DESFECHO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT064"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT064"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "HORIZONTE",
+                    "DEFINICAO_DESFECHO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT065"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT065"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "HORIZONTE",
+                    "DEFINICAO_DESFECHO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT066"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT066"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT067"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT067"
+                },
+                "unit": {
+                  "const": "candidatos/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "ALVO",
+                    "MODALIDADE",
+                    "VIGENCIA",
+                    "UNIVERSO_CANDIDATOS",
+                    "DOCUMENTO"
+                  ],
+                  "maxProperties": 11
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT068"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT068"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "ETAPA_PROVA"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT069"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT069"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT070"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT070"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "GRUPO",
+                    "DEFINICAO_ELEGIBILIDADE"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT071"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT071"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "GRUPO",
+                    "JANELA_TRANSICAO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT072"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT072"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "HORIZONTE",
+                    "DEFINICAO_DESFECHO"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT073"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT073"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DEFINICAO",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "TERRITORIO",
+                    "ELEGIBILIDADE",
+                    "REFERENCIA_POPULACAO"
+                  ],
+                  "maxProperties": 11
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT074"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT074"
+                },
+                "unit": {
+                  "const": "desvios-padrão Saeb"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT075"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT075"
+                },
+                "unit": {
+                  "const": "desvios-padrão Saeb"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT076"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT076"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT077"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT077"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT078"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT078"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT079"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT079"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT080"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT080"
+                },
+                "unit": {
+                  "const": "pontos Enem"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "VERSAO_APLICAVEL",
+                    "MODELO",
+                    "POPULACAO"
+                  ],
+                  "maxProperties": 8
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT081"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT081"
+                },
+                "unit": {
+                  "const": "pessoas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "PROGRAMA",
+                    "RECORTE"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT082"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT082"
+                },
+                "unit": {
+                  "const": "pessoas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "PROGRAMA",
+                    "RECORTE"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT083"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT083"
+                },
+                "unit": {
+                  "const": "inscritos/vaga"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "PROGRAMA",
+                    "RECORTE"
+                  ],
+                  "maxProperties": 10
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT084"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT084"
+                },
+                "unit": {
+                  "const": "proporção"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_COORTE_OU_JANELA",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "UNIVERSOS_DISJUNTOS",
+                    "VERSAO_APLICAVEL",
+                    "PROGRAMA",
+                    "RECORTE",
+                    "CRITERIO_CONCLUSAO"
+                  ],
+                  "maxProperties": 11
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "MT085"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rows": {
+            "items": {
+              "properties": {
+                "metric": {
+                  "const": "MT085"
+                },
+                "unit": {
+                  "const": "vagas"
+                },
+                "guards": {
+                  "required": [
+                    "MESMA_METRICA",
+                    "MESMA_UNIDADE",
+                    "MESMA_DEFINICAO",
+                    "MESMA_ETAPA",
+                    "MESMA_DATA_CORTE_COMPATIVEL",
+                    "VERSAO_APLICAVEL",
+                    "CAMPUS",
+                    "CURSO",
+                    "SERIE"
+                  ],
+                  "maxProperties": 9
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

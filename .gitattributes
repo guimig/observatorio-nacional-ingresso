@@ -1,0 +1,8 @@
+* text=auto
+*.pdf -text
+*.png -text
+*.xlsx -text
+*.py text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf

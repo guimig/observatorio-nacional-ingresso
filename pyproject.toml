@@ -1,0 +1,10 @@
+[project]
+name = "emi-operational-foundation"
+version = "0.10.0"
+requires-python = ">=3.11"
+dependencies = ["jsonschema==4.26.0"]
+
+[project.optional-dependencies]
+pdf-text = ["pypdf==6.21.4", "pdfplumber==0.11.9", "pdfminer.six==20251230"]
+
+ocr-local = ["Pillow==13.0.0", "pypdf==6.21.4"]

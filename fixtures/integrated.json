@@ -1,0 +1,229 @@
+[
+  {
+    "contract": "emi.reference.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "reference": {
+      "content_version": "0.0.0",
+      "schema_version": "1.0-rc11",
+      "version_id": "SYN-VERSION",
+      "reversal_checkpoint": "SYN-REVERSAL",
+      "environment": "SYNTHETIC",
+      "approval": "NOT_APPROVED",
+      "registry_digest": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+    }
+  },
+  {
+    "contract": "emi.manifest.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "run_id": "SYN-RUN",
+    "reference": {
+      "content_version": "0.0.0",
+      "schema_version": "1.0-rc11",
+      "version_id": "SYN-VERSION",
+      "reversal_checkpoint": "SYN-REVERSAL",
+      "environment": "SYNTHETIC",
+      "approval": "NOT_APPROVED",
+      "registry_digest": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+    },
+    "network": false,
+    "ai": false,
+    "publication": false,
+    "external_write": false
+  },
+  {
+    "contract": "emi.document.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "document_id": "SYN-DOC-A",
+    "sha256": "4f394cb50a1be1dffba1c58fb4485019dab7980c09f14f222d95f839a8738b7f",
+    "source": "https://example.invalid/A",
+    "media_type": "application/pdf",
+    "document_kind": "EDITAL",
+    "classification_status": "SYNTHETIC_ONLY"
+  },
+  {
+    "contract": "emi.document.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "document_id": "SYN-DOC-B",
+    "sha256": "fe3238b4e491b072dd27b16c280e8c45274f4a021c866585d94bfcfe1b7dc260",
+    "source": "https://example.invalid/B",
+    "media_type": "application/pdf",
+    "document_kind": "RETIFICACAO",
+    "classification_status": "SYNTHETIC_ONLY"
+  },
+  {
+    "contract": "emi.document.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "document_id": "SYN-DOC-C",
+    "sha256": "4f4002f7f7d539508cc43e61800dc7f4b672f25d8b4f44ead4b2dd94918bee47",
+    "source": "https://example.invalid/C",
+    "media_type": "application/pdf",
+    "document_kind": "OUTRO",
+    "classification_status": "SYNTHETIC_ONLY"
+  },
+  {
+    "contract": "emi.relation.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "relation_id": "SYN-REL-A",
+    "origin_id": "SYN-DOC-B",
+    "destination_id": "SYN-DOC-A",
+    "relation_type": "RETIFICA_PARCIAL",
+    "scope": "Apenas quantidade de vagas da oferta ficticia"
+  },
+  {
+    "contract": "emi.evidence.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "evidence_id": "SYN-EV-A",
+    "document_id": "SYN-DOC-A",
+    "target": {
+      "table": "Ofertas",
+      "record_id": "SYN-OFFER-A",
+      "field": "quantidade_vagas"
+    },
+    "raw": "40",
+    "normalized": 40,
+    "locator": "pagina ficticia 1, linha A",
+    "quality": "QD01",
+    "document_level": "D3",
+    "scope": "Oferta ficticia A",
+    "limitation": "Exemplo sintetico, sem validade cientifica"
+  },
+  {
+    "contract": "emi.evidence.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "evidence_id": "SYN-EV-B",
+    "document_id": "SYN-DOC-B",
+    "target": {
+      "table": "Ofertas",
+      "record_id": "SYN-OFFER-A",
+      "field": "quantidade_vagas"
+    },
+    "raw": "36",
+    "normalized": 36,
+    "locator": "pagina ficticia 1, linha A",
+    "quality": "QD01",
+    "document_level": "D3",
+    "scope": "Oferta ficticia A",
+    "limitation": "Exemplo sintetico, sem validade cientifica"
+  },
+  {
+    "contract": "emi.evidence.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "evidence_id": "SYN-EV-C",
+    "document_id": "SYN-DOC-C",
+    "target": {
+      "table": "Ofertas",
+      "record_id": "SYN-OFFER-A",
+      "field": "quantidade_vagas"
+    },
+    "raw": "38",
+    "normalized": 38,
+    "locator": "pagina ficticia 1, linha A",
+    "quality": "QD08",
+    "document_level": "D3",
+    "scope": "Oferta ficticia A",
+    "limitation": "Exemplo sintetico, sem validade cientifica"
+  },
+  {
+    "contract": "emi.proposal.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "proposal_id": "SYN-PROP",
+    "target": {
+      "table": "Ofertas",
+      "record_id": "SYN-OFFER-A",
+      "field": "quantidade_vagas"
+    },
+    "operation": "UPDATE_CANDIDATE",
+    "before": 40,
+    "after": 36,
+    "evidence_ids": [
+      "SYN-EV-A",
+      "SYN-EV-B",
+      "SYN-EV-C"
+    ],
+    "status": "PENDING_REVIEW",
+    "reference": {
+      "content_version": "0.0.0",
+      "schema_version": "1.0-rc11",
+      "version_id": "SYN-VERSION",
+      "reversal_checkpoint": "SYN-REVERSAL",
+      "environment": "SYNTHETIC",
+      "approval": "NOT_APPROVED",
+      "registry_digest": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+    }
+  },
+  {
+    "contract": "emi.validation.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "validation_id": "SYN-VAL",
+    "subject_id": "SYN-PROP",
+    "result": "BLOCKED",
+    "codes": [
+      "PENDING_SCIENTIFIC_REVIEW",
+      "UNIT_CONFLICT_MC001"
+    ],
+    "scientific_approval": false
+  },
+  {
+    "contract": "emi.batch.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "batch_id": "SYN-BATCH",
+    "reference": {
+      "content_version": "0.0.0",
+      "schema_version": "1.0-rc11",
+      "version_id": "SYN-VERSION",
+      "reversal_checkpoint": "SYN-REVERSAL",
+      "environment": "SYNTHETIC",
+      "approval": "NOT_APPROVED",
+      "registry_digest": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+    },
+    "proposal_ids": [
+      "SYN-PROP"
+    ],
+    "state": "CANDIDATE_ONLY"
+  },
+  {
+    "contract": "emi.receipt.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "receipt_id": "SYN-RECEIPT",
+    "batch_id": "SYN-BATCH",
+    "status": "SIMULATED",
+    "digest": "219d20d462339ab92b0c548afb5765d3d52990044ffaf08ec7c033c70544c2a1",
+    "scientific_write": false
+  },
+  {
+    "contract": "emi.operational-checkpoint.v1-draft",
+    "synthetic": true,
+    "classification": "C0",
+    "canApply": false,
+    "checkpoint_id": "SYN-CHECK",
+    "run_id": "SYN-RUN",
+    "digest": "01567113bbc717443574bdce9e2c5778400283e91465265c82b404f2955f24ee",
+    "state": "SYNTHETIC_ONLY"
+  }
+]

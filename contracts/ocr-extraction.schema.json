@@ -1,0 +1,614 @@
+{
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.extraction.ocr.v1-draft"
+    },
+    "case_id": {
+      "type": "string",
+      "maxLength": 56,
+      "pattern": "^SYN-OCR-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "extraction_id": {
+      "type": "string",
+      "maxLength": 67,
+      "pattern": "^SYN-EXTRACTION-OCR-[A-Z0-9][A-Z0-9-]{0,47}$"
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "content_version": {
+          "const": "0.0.0"
+        },
+        "schema_version": {
+          "const": "1.0-rc11"
+        },
+        "registry_version": {
+          "const": "SYN-VERSION"
+        },
+        "registry_digest": {
+          "const": "41c3bd7e8473a8bdb74c970409436cce19af873428e50a33166d4f45486dc0d5"
+        }
+      },
+      "required": [
+        "content_version",
+        "schema_version",
+        "registry_version",
+        "registry_digest"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string",
+          "maxLength": 56,
+          "pattern": "^SYN-OCR-[A-Z0-9][A-Z0-9-]{0,47}$"
+        },
+        "corpus_version": {
+          "const": "C0-OCR-1"
+        },
+        "catalog_digest": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "artifact_sha256": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2097152
+        },
+        "media_type": {
+          "enum": [
+            "image/png",
+            "application/pdf",
+            "text/plain"
+          ]
+        },
+        "route": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^https://example[.]invalid/ocr/[a-z0-9-]+$"
+        },
+        "logical_context": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^SYN-CONTEXT-OCR-[A-Z0-9-]+$"
+        },
+        "observed_at": {
+          "const": null
+        }
+      },
+      "required": [
+        "fixture_id",
+        "corpus_version",
+        "catalog_digest",
+        "artifact_sha256",
+        "bytes",
+        "media_type",
+        "route",
+        "logical_context",
+        "observed_at"
+      ],
+      "additionalProperties": false
+    },
+    "parser": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": "OCR_C0"
+        },
+        "version": {
+          "const": "1.0.0"
+        },
+        "parameters_digest": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "adapter": {
+          "enum": [
+            "TESSERACT_LOCAL",
+            "DISABLED"
+          ]
+        },
+        "engine": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "const": "TESSERACT_LOCAL"
+                },
+                "version": {
+                  "const": "5.5.0"
+                },
+                "binary_sha256": {
+                  "type": "string",
+                  "maxLength": 64,
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "model_sha256": {
+                  "type": "string",
+                  "maxLength": 64,
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "language": {
+                  "const": "eng"
+                },
+                "psm": {
+                  "const": 6
+                },
+                "dpi_hint": {
+                  "const": 288
+                },
+                "threads": {
+                  "const": 1
+                }
+              },
+              "required": [
+                "id",
+                "version",
+                "binary_sha256",
+                "model_sha256",
+                "language",
+                "psm",
+                "dpi_hint",
+                "threads"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "libraries": {
+          "type": "object",
+          "properties": {
+            "Pillow": {
+              "const": "13.0.0"
+            },
+            "pypdf": {
+              "const": "6.21.4"
+            }
+          },
+          "required": [
+            "Pillow",
+            "pypdf"
+          ],
+          "additionalProperties": false
+        },
+        "order": {
+          "const": "PAGE_ENGINE_WORD_ORDER"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "parameters_digest",
+        "adapter",
+        "engine",
+        "libraries",
+        "order"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "EXTRACTED_REVIEW_REQUIRED",
+        "PARTIAL_REVIEW_REQUIRED",
+        "NO_EXTRACTABLE_CONTENT",
+        "BLOCKED"
+      ]
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "source_size_px": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1600
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "normalized_size_px": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1600
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "rotation_cw": {
+            "enum": [
+              0,
+              90,
+              180,
+              270
+            ]
+          },
+          "orientation_source": {
+            "const": "PINNED_SYNTHETIC_MANIFEST"
+          },
+          "forward_affine": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": -1600,
+              "maximum": 1600
+            },
+            "minItems": 6,
+            "maxItems": 6
+          },
+          "raw_raster_sha256": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "normalized_png_sha256": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "pdf_size_mpt": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 400000
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "region_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "low_confidence_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "state": {
+            "enum": [
+              "REGIONS_RECOGNIZED",
+              "NO_TEXT_RECOGNIZED"
+            ]
+          }
+        },
+        "required": [
+          "page",
+          "source_size_px",
+          "normalized_size_px",
+          "rotation_cw",
+          "orientation_source",
+          "forward_affine",
+          "raw_raster_sha256",
+          "normalized_png_sha256",
+          "pdf_size_mpt",
+          "region_count",
+          "low_confidence_count",
+          "state"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 3
+    },
+    "fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fragment_id": {
+            "type": "string",
+            "maxLength": 53,
+            "pattern": "^SYN-OCR-FRAG-[0-9A-F]{40}$"
+          },
+          "digest": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "raw": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "role": {
+            "const": "OCR_WORD"
+          },
+          "confidence_raw": {
+            "type": "string",
+            "maxLength": 10,
+            "pattern": "^(?:0|[1-9][0-9]{0,2})(?:[.][0-9]{1,6})?$"
+          },
+          "confidence_bp": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "low_confidence": {
+            "type": "boolean"
+          },
+          "quality": {
+            "const": "QD06"
+          },
+          "review_state": {
+            "const": "HUMAN_REVIEW_REQUIRED"
+          },
+          "locator": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "const": "OCR_REGION"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "region": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "word_key": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 999999
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "bbox_normalized_px": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1600
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "bbox_source_px": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1600
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "bbox_pdf_mpt": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 400000
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "coordinate_system": {
+                "const": "TOP_LEFT_HALF_OPEN"
+              }
+            },
+            "required": [
+              "kind",
+              "page",
+              "region",
+              "word_key",
+              "bbox_normalized_px",
+              "bbox_source_px",
+              "bbox_pdf_mpt",
+              "coordinate_system"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "fragment_id",
+          "digest",
+          "raw",
+          "role",
+          "confidence_raw",
+          "confidence_bp",
+          "low_confidence",
+          "quality",
+          "review_state",
+          "locator"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 100
+    },
+    "candidates": {
+      "type": "array",
+      "items": {},
+      "maxItems": 0
+    },
+    "diagnostics": {
+      "type": "object",
+      "properties": {
+        "codes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "OCR_INPUT_LIMIT",
+              "OCR_PIXEL_LIMIT",
+              "OCR_PAGE_LIMIT",
+              "OCR_ORIENTATION_UNSUPPORTED",
+              "OCR_ORIENTATION_COUNT",
+              "OCR_MEDIA",
+              "OCR_PNG_HEADER",
+              "OCR_PNG_STRUCTURE",
+              "OCR_PNG_CRC",
+              "OCR_PNG_PROFILE",
+              "OCR_PNG_INFLATION",
+              "OCR_PNG_DECODE",
+              "OCR_PDF_PROFILE",
+              "OCR_PDF_STRUCTURE",
+              "OCR_PDF_GEOMETRY",
+              "OCR_DEPENDENCY_VERSION",
+              "OCR_DEPENDENCY_UNAVAILABLE",
+              "OCR_ENGINE_UNAVAILABLE",
+              "OCR_ENGINE_VERSION",
+              "OCR_ENGINE_FAILED",
+              "OCR_ENGINE_TIMEOUT",
+              "OCR_OUTPUT_LIMIT",
+              "OCR_TSV",
+              "OCR_TSV_GEOMETRY",
+              "OCR_REGION_LIMIT",
+              "OCR_LOW_CONFIDENCE",
+              "OCR_PAGE_NO_TEXT",
+              "CLASSIFICATION_BLOCKED",
+              "CATEGORY_BLOCKED",
+              "LITERAL_LIMIT",
+              "ENVELOPE_LIMIT",
+              "INPUT_LIMIT",
+              "TEXT_LIMIT_OR_CONTROL",
+              "FORMULA_LIKE_TEXT",
+              "SENSITIVE_PATTERN"
+            ]
+          },
+          "maxItems": 35
+        },
+        "page_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "region_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "low_confidence_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "no_text_pages": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "blocked_document": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "codes",
+        "page_count",
+        "region_count",
+        "low_confidence_count",
+        "no_text_pages",
+        "blocked_document"
+      ],
+      "additionalProperties": false
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "synthetic": {
+          "const": true
+        },
+        "classification": {
+          "const": "C0"
+        },
+        "canApply": {
+          "const": false
+        },
+        "scientific_approval": {
+          "const": false
+        },
+        "publicReleaseAuthorized": {
+          "const": false
+        },
+        "scientific_write": {
+          "const": false
+        },
+        "network_requests": {
+          "const": 0
+        },
+        "human_review_required": {
+          "const": true
+        },
+        "external_ai": {
+          "const": false
+        },
+        "automatic_field_mapping": {
+          "const": false
+        }
+      },
+      "required": [
+        "synthetic",
+        "classification",
+        "canApply",
+        "scientific_approval",
+        "publicReleaseAuthorized",
+        "scientific_write",
+        "network_requests",
+        "human_review_required",
+        "external_ai",
+        "automatic_field_mapping"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "contract",
+    "case_id",
+    "extraction_id",
+    "reference",
+    "source",
+    "parser",
+    "status",
+    "pages",
+    "fragments",
+    "candidates",
+    "diagnostics",
+    "flags"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp010:ocr-extraction:draft1"
+}

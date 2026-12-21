@@ -1,0 +1,1904 @@
+{
+  "backup_equal": true,
+  "initial": {
+    "canApply": false,
+    "classification": "C0",
+    "identity": {
+      "complete_logical_keys": 4,
+      "observations": 5,
+      "routes": 5,
+      "unique_binary": 4
+    },
+    "network_requests": 0,
+    "observations": [
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-01",
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-A",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-A",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "ccbe45f90d8b4387ede6913eb147480eb229db30aaa14b27308a0dd60c78e332",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-A",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-A",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_B",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-B",
+            "act_type": "RETIFICACAO",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-02",
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-B",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-B",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "bbcfdeae9fd18d0c03c4f205347b7c761de497c04abc54fef3e9129dd4a556cf",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-B",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-B",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A_REENCODED",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-03",
+            "version": "SYN-V2"
+          },
+          "observation_id": "SYN-OBS-C",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-C",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "836c34337289727635446e416cb677513c5cc47422b7adb0877ddc91a489b6b2",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-C",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+          "size_bytes": 18,
+          "source_key": "https://example.invalid/SYN-OBS-C",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-04",
+            "version": "SYN-V3"
+          },
+          "observation_id": "SYN-OBS-D",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-D",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "BINARY_DUPLICATE",
+            "BINARY_LOGICAL_DIVERGENCE"
+          ],
+          "logical_key": "3953b6e5b0da565e8543c55e927174da1e08fd48c9dd1b6fa19de211d37e4ac5",
+          "matches": {
+            "same_binary": [
+              "SYN-OBS-A"
+            ],
+            "same_binary_different_logical": [
+              "SYN-OBS-A"
+            ],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-D",
+          "publicReleaseAuthorized": false,
+          "review_required": true,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-D",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "HTML_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "OUTRO",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": null,
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-E",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-E",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY",
+            "INCOMPLETE_LOGICAL_IDENTITY"
+          ],
+          "logical_key": null,
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "text/html",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-E",
+          "publicReleaseAuthorized": false,
+          "review_required": true,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "4d88cf8de5ec7a1ca5ddc2cc6ddd87bf3d900b238c638cf0d4f07fb37e1118a7",
+          "size_bytes": 18,
+          "source_key": "https://example.invalid/SYN-OBS-E",
+          "synthetic": true
+        }
+      }
+    ],
+    "publicReleaseAuthorized": false,
+    "scientific_approval": false,
+    "storage": {
+      "canApply": false,
+      "evaluations": 0,
+      "events": 1,
+      "links": 12,
+      "memberships": 14,
+      "records": 14,
+      "runs": 1,
+      "schema": 4,
+      "scientific_approval": false
+    },
+    "synthetic": true
+  },
+  "migrated": {
+    "canApply": false,
+    "classification": "C0",
+    "identity": {
+      "complete_logical_keys": 4,
+      "observations": 5,
+      "routes": 5,
+      "unique_binary": 4
+    },
+    "network_requests": 0,
+    "observations": [
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-01",
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-A",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-A",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "ccbe45f90d8b4387ede6913eb147480eb229db30aaa14b27308a0dd60c78e332",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-A",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-A",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_B",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-B",
+            "act_type": "RETIFICACAO",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-02",
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-B",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-B",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "bbcfdeae9fd18d0c03c4f205347b7c761de497c04abc54fef3e9129dd4a556cf",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-B",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-B",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A_REENCODED",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-03",
+            "version": "SYN-V2"
+          },
+          "observation_id": "SYN-OBS-C",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-C",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY"
+          ],
+          "logical_key": "836c34337289727635446e416cb677513c5cc47422b7adb0877ddc91a489b6b2",
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-C",
+          "publicReleaseAuthorized": false,
+          "review_required": false,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+          "size_bytes": 18,
+          "source_key": "https://example.invalid/SYN-OBS-C",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "PDF_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "EDITAL",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": "2024-01-04",
+            "version": "SYN-V3"
+          },
+          "observation_id": "SYN-OBS-D",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-D",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "BINARY_DUPLICATE",
+            "BINARY_LOGICAL_DIVERGENCE"
+          ],
+          "logical_key": "3953b6e5b0da565e8543c55e927174da1e08fd48c9dd1b6fa19de211d37e4ac5",
+          "matches": {
+            "same_binary": [
+              "SYN-OBS-A"
+            ],
+            "same_binary_different_logical": [
+              "SYN-OBS-A"
+            ],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "application/pdf",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-D",
+          "publicReleaseAuthorized": false,
+          "review_required": true,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+          "size_bytes": 17,
+          "source_key": "https://example.invalid/SYN-OBS-D",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "canApply": false,
+          "case": "HTML_A",
+          "classification": "C0",
+          "logical": {
+            "act_number": "SYN-A",
+            "act_type": "OUTRO",
+            "act_year": 2024,
+            "institution": "SYN-IF-A",
+            "scope": "SYN-SCOPE",
+            "temporal": null,
+            "version": "SYN-V1"
+          },
+          "observation_id": "SYN-OBS-E",
+          "observed_at": "2024-02-01T00:00:00+00:00",
+          "publicReleaseAuthorized": false,
+          "schema": "emi-document-observation.c0/1",
+          "scientific_approval": false,
+          "source": "https://example.invalid/SYN-OBS-E",
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "flags": [
+            "NEW_BINARY",
+            "INCOMPLETE_LOGICAL_IDENTITY"
+          ],
+          "logical_key": null,
+          "matches": {
+            "same_binary": [],
+            "same_binary_different_logical": [],
+            "same_logical_changed_binary": [],
+            "same_logical_same_binary": [],
+            "same_url_changed_binary": [],
+            "same_url_same_binary": []
+          },
+          "media_type": "text/html",
+          "network_requests": 0,
+          "observation_id": "SYN-OBS-E",
+          "publicReleaseAuthorized": false,
+          "review_required": true,
+          "schema": "emi-document-identity.c0/1",
+          "scientific_approval": false,
+          "sha256": "4d88cf8de5ec7a1ca5ddc2cc6ddd87bf3d900b238c638cf0d4f07fb37e1118a7",
+          "size_bytes": 18,
+          "source_key": "https://example.invalid/SYN-OBS-E",
+          "synthetic": true
+        }
+      }
+    ],
+    "publicReleaseAuthorized": false,
+    "scientific_approval": false,
+    "storage": {
+      "canApply": false,
+      "evaluations": 0,
+      "events": 1,
+      "links": 12,
+      "memberships": 14,
+      "records": 14,
+      "runs": 1,
+      "schema": 5,
+      "scientific_approval": false
+    },
+    "synthetic": true
+  },
+  "readback": {
+    "canApply": false,
+    "classification": "C0",
+    "history": [
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-1",
+          "kind": "RETIFICA_PARCIAL",
+          "origin": "SYN-OBS-B",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-1",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-B",
+              "act_type": "RETIFICACAO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-02",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "2ba98ede9aa2b5a8b87e347adcd03afd9f134c774c6770cb70a1afb6a6347a6b",
+            "observation_id": "SYN-OBS-B",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+            "source": "https://example.invalid/SYN-OBS-B"
+          },
+          "overlapping_candidates": [],
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-1",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "CONFIRMAR_SIMULACAO",
+          "event_id": "SYN-REV-1",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-1",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-1",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-1",
+          "review_required": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "CONFIRMADA_SIMULACAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-2",
+          "kind": "VERSAO_POSTERIOR",
+          "origin": "SYN-OBS-C",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-2",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-03",
+              "version": "SYN-V2"
+            },
+            "observation_hash": "44434d67550e0309299205856f2f2575f6ebb2c3e81236900fb518dc34ee4ff8",
+            "observation_id": "SYN-OBS-C",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+            "source": "https://example.invalid/SYN-OBS-C"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1"
+          ],
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-2",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "CONFIRMAR_SIMULACAO",
+          "event_id": "SYN-REV-2",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-2",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-2",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-2",
+          "review_required": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "CONFIRMADA_SIMULACAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-C",
+          "effective_on": null,
+          "event_id": "SYN-REL-3",
+          "kind": "REPUBLICACAO",
+          "origin": "SYN-OBS-D",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-03",
+              "version": "SYN-V2"
+            },
+            "observation_hash": "44434d67550e0309299205856f2f2575f6ebb2c3e81236900fb518dc34ee4ff8",
+            "observation_id": "SYN-OBS-C",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+            "source": "https://example.invalid/SYN-OBS-C"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-3",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-04",
+              "version": "SYN-V3"
+            },
+            "observation_hash": "19d64b6aea9c91d7ff813d5c71fe754bd868acee039321bec4c1e0035b973bd7",
+            "observation_id": "SYN-OBS-D",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-D"
+          },
+          "overlapping_candidates": [],
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-3",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "CONFIRMAR_SIMULACAO",
+          "event_id": "SYN-REV-3",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-3",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-3",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-3",
+          "review_required": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "CONFIRMADA_SIMULACAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-4",
+          "kind": "ANEXO",
+          "origin": "SYN-OBS-E",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-4",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "OUTRO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": null,
+              "version": "SYN-V1"
+            },
+            "observation_hash": "0a8d3d46fe133c5015b423e39c312d4dbf4b181b8715115b7cb97916d5e9ee65",
+            "observation_id": "SYN-OBS-E",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "4d88cf8de5ec7a1ca5ddc2cc6ddd87bf3d900b238c638cf0d4f07fb37e1118a7",
+            "source": "https://example.invalid/SYN-OBS-E"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2"
+          ],
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-4",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "REJEITAR",
+          "event_id": "SYN-REV-4",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-4",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-4",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-4",
+          "review_required": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "REJEITADA_SIMULACAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "COMPARACAO_SINTETICA",
+          "canApply": false,
+          "claims": {
+            "SYN-VAGAS": {
+              "destination": 40,
+              "origin": 36
+            }
+          },
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-5",
+          "kind": "DIVERGENCIA",
+          "origin": "SYN-OBS-B",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-5",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-B",
+              "act_type": "RETIFICACAO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-02",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "2ba98ede9aa2b5a8b87e347adcd03afd9f134c774c6770cb70a1afb6a6347a6b",
+            "observation_id": "SYN-OBS-B",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+            "source": "https://example.invalid/SYN-OBS-B"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2",
+            "SYN-REL-4"
+          ],
+          "publicReleaseAuthorized": false,
+          "quality": "QD08",
+          "relation_id": "SYN-REL-5",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "CONFIRMAR_SIMULACAO",
+          "event_id": "SYN-REV-5",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-5",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-5",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD08",
+          "relation_id": "SYN-REL-5",
+          "review_required": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "CONFIRMADA_SIMULACAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-6",
+          "kind": "CONSOLIDACAO_CANDIDATA",
+          "origin": "SYN-OBS-D",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "confirmation_blockers": [
+            "CONSOLIDACAO_NAO_AUTORIZADA"
+          ],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "effective_document_selected": false,
+          "event_id": "SYN-REL-6",
+          "network_requests": 0,
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-04",
+              "version": "SYN-V3"
+            },
+            "observation_hash": "19d64b6aea9c91d7ff813d5c71fe754bd868acee039321bec4c1e0035b973bd7",
+            "observation_id": "SYN-OBS-D",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-D"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2",
+            "SYN-REL-4",
+            "SYN-REL-5"
+          ],
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-6",
+          "review_required": true,
+          "same_binary": true,
+          "same_binary_proves_relation": false,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "MANTER_PENDENTE",
+          "event_id": "SYN-REV-6",
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-6",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-6",
+          "network_requests": 0,
+          "previous_review": null,
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-6",
+          "review_required": true,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      },
+      {
+        "request": {
+          "action": "REVIEW",
+          "canApply": false,
+          "classification": "C0",
+          "decision": "MANTER_PENDENTE",
+          "event_id": "SYN-REV-7",
+          "previous_review": "SYN-REV-3",
+          "publicReleaseAuthorized": false,
+          "reason": "SYN-REASON",
+          "recorded_at": "2024-02-02T00:00:00+00:00",
+          "relation_id": "SYN-REL-3",
+          "reviewer": "SYN-REVIEWER",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "synthetic": true
+        },
+        "result": {
+          "canApply": false,
+          "classification": "C0",
+          "conflict_resolved": false,
+          "effective_document_selected": false,
+          "event_id": "SYN-REV-7",
+          "network_requests": 0,
+          "previous_review": "SYN-REV-3",
+          "publicReleaseAuthorized": false,
+          "quality": "QD06",
+          "relation_id": "SYN-REL-3",
+          "review_required": true,
+          "schema": "emi-document-relation-result.c0/1",
+          "scientific_approval": false,
+          "scientific_write": false,
+          "state": "PENDENTE_REVISAO",
+          "synthetic": true
+        }
+      }
+    ],
+    "network_requests": 0,
+    "publicReleaseAuthorized": false,
+    "relations": {
+      "candidates": 6,
+      "confirmed_simulated": 3,
+      "events": 13,
+      "pending": 2,
+      "rejected_simulated": 1,
+      "reviews": 7
+    },
+    "scientific_approval": false,
+    "states": {
+      "SYN-REL-1": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-1",
+        "proposal_result": {
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-B",
+              "act_type": "RETIFICACAO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-02",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "2ba98ede9aa2b5a8b87e347adcd03afd9f134c774c6770cb70a1afb6a6347a6b",
+            "observation_id": "SYN-OBS-B",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+            "source": "https://example.invalid/SYN-OBS-B"
+          },
+          "overlapping_candidates": [],
+          "quality": "QD06",
+          "relation_id": "SYN-REL-1",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-1",
+          "kind": "RETIFICA_PARCIAL",
+          "origin": "SYN-OBS-B",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "CONFIRMADA_SIMULACAO"
+      },
+      "SYN-REL-2": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-2",
+        "proposal_result": {
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-03",
+              "version": "SYN-V2"
+            },
+            "observation_hash": "44434d67550e0309299205856f2f2575f6ebb2c3e81236900fb518dc34ee4ff8",
+            "observation_id": "SYN-OBS-C",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+            "source": "https://example.invalid/SYN-OBS-C"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1"
+          ],
+          "quality": "QD06",
+          "relation_id": "SYN-REL-2",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-2",
+          "kind": "VERSAO_POSTERIOR",
+          "origin": "SYN-OBS-C",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "CONFIRMADA_SIMULACAO"
+      },
+      "SYN-REL-3": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-7",
+        "proposal_result": {
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-03",
+              "version": "SYN-V2"
+            },
+            "observation_hash": "44434d67550e0309299205856f2f2575f6ebb2c3e81236900fb518dc34ee4ff8",
+            "observation_id": "SYN-OBS-C",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "b6044ac140c46b7390c7d139adda1bb7e5c05fa9da7d32783182fbce29615024",
+            "source": "https://example.invalid/SYN-OBS-C"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-04",
+              "version": "SYN-V3"
+            },
+            "observation_hash": "19d64b6aea9c91d7ff813d5c71fe754bd868acee039321bec4c1e0035b973bd7",
+            "observation_id": "SYN-OBS-D",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-D"
+          },
+          "overlapping_candidates": [],
+          "quality": "QD06",
+          "relation_id": "SYN-REL-3",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-C",
+          "effective_on": null,
+          "event_id": "SYN-REL-3",
+          "kind": "REPUBLICACAO",
+          "origin": "SYN-OBS-D",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "PENDENTE_REVISAO"
+      },
+      "SYN-REL-4": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-4",
+        "proposal_result": {
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "OUTRO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": null,
+              "version": "SYN-V1"
+            },
+            "observation_hash": "0a8d3d46fe133c5015b423e39c312d4dbf4b181b8715115b7cb97916d5e9ee65",
+            "observation_id": "SYN-OBS-E",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "4d88cf8de5ec7a1ca5ddc2cc6ddd87bf3d900b238c638cf0d4f07fb37e1118a7",
+            "source": "https://example.invalid/SYN-OBS-E"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2"
+          ],
+          "quality": "QD06",
+          "relation_id": "SYN-REL-4",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-4",
+          "kind": "ANEXO",
+          "origin": "SYN-OBS-E",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "REJEITADA_SIMULACAO"
+      },
+      "SYN-REL-5": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-5",
+        "proposal_result": {
+          "confirmation_blockers": [],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-B",
+              "act_type": "RETIFICACAO",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-02",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "2ba98ede9aa2b5a8b87e347adcd03afd9f134c774c6770cb70a1afb6a6347a6b",
+            "observation_id": "SYN-OBS-B",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+            "source": "https://example.invalid/SYN-OBS-B"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2",
+            "SYN-REL-4"
+          ],
+          "quality": "QD08",
+          "relation_id": "SYN-REL-5",
+          "review_required": true,
+          "same_binary": false,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "COMPARACAO_SINTETICA",
+          "canApply": false,
+          "claims": {
+            "SYN-VAGAS": {
+              "destination": 40,
+              "origin": 36
+            }
+          },
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-5",
+          "kind": "DIVERGENCIA",
+          "origin": "SYN-OBS-B",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "CONFIRMADA_SIMULACAO"
+      },
+      "SYN-REL-6": {
+        "last_at": "2024-02-02T00:00:00+00:00",
+        "last_review": "SYN-REV-6",
+        "proposal_result": {
+          "confirmation_blockers": [
+            "CONSOLIDACAO_NAO_AUTORIZADA"
+          ],
+          "destination": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-01",
+              "version": "SYN-V1"
+            },
+            "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+            "observation_id": "SYN-OBS-A",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-A"
+          },
+          "origin": {
+            "logical": {
+              "act_number": "SYN-A",
+              "act_type": "EDITAL",
+              "act_year": 2024,
+              "institution": "SYN-IF-A",
+              "scope": "SYN-SCOPE",
+              "temporal": "2024-01-04",
+              "version": "SYN-V3"
+            },
+            "observation_hash": "19d64b6aea9c91d7ff813d5c71fe754bd868acee039321bec4c1e0035b973bd7",
+            "observation_id": "SYN-OBS-D",
+            "observed_at": "2024-02-01T00:00:00+00:00",
+            "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+            "source": "https://example.invalid/SYN-OBS-D"
+          },
+          "overlapping_candidates": [
+            "SYN-REL-1",
+            "SYN-REL-2",
+            "SYN-REL-4",
+            "SYN-REL-5"
+          ],
+          "quality": "QD06",
+          "relation_id": "SYN-REL-6",
+          "review_required": true,
+          "same_binary": true,
+          "same_binary_proves_relation": false,
+          "state": "PENDENTE_REVISAO"
+        },
+        "request": {
+          "action": "PROPOSE",
+          "basis": "REFERENCIA_EXPLICITA_SINTETICA",
+          "canApply": false,
+          "claims": {},
+          "classification": "C0",
+          "destination": "SYN-OBS-A",
+          "effective_on": null,
+          "event_id": "SYN-REL-6",
+          "kind": "CONSOLIDACAO_CANDIDATA",
+          "origin": "SYN-OBS-D",
+          "provenance": {
+            "SYN-VAGAS": {
+              "destination_locator": "SYN-PAGE-A",
+              "origin_locator": "SYN-PAGE-B"
+            }
+          },
+          "publicReleaseAuthorized": false,
+          "recorded_at": "2024-02-01T00:00:00+00:00",
+          "schema": "emi-document-relation-event.c0/1",
+          "scientific_approval": false,
+          "scope": {
+            "context": "SYN-OFFER-A",
+            "fields": [
+              "SYN-VAGAS"
+            ]
+          },
+          "synthetic": true
+        },
+        "state": "PENDENTE_REVISAO"
+      }
+    },
+    "storage": {
+      "canApply": false,
+      "evaluations": 0,
+      "events": 1,
+      "links": 12,
+      "memberships": 14,
+      "records": 14,
+      "runs": 1,
+      "schema": 5,
+      "scientific_approval": false
+    },
+    "synthetic": true
+  },
+  "replay": {
+    "new_events": 0,
+    "result": {
+      "canApply": false,
+      "classification": "C0",
+      "confirmation_blockers": [],
+      "destination": {
+        "logical": {
+          "act_number": "SYN-A",
+          "act_type": "EDITAL",
+          "act_year": 2024,
+          "institution": "SYN-IF-A",
+          "scope": "SYN-SCOPE",
+          "temporal": "2024-01-01",
+          "version": "SYN-V1"
+        },
+        "observation_hash": "9ca4ac749f865a95cec02a8665fd423e14f4df52a542830790cba24da1783e6e",
+        "observation_id": "SYN-OBS-A",
+        "observed_at": "2024-02-01T00:00:00+00:00",
+        "sha256": "fdf9efb815a7bfb582b7f8e69b6e080aecb98bb6793d812a4fd07d80df2d3805",
+        "source": "https://example.invalid/SYN-OBS-A"
+      },
+      "effective_document_selected": false,
+      "event_id": "SYN-REL-1",
+      "network_requests": 0,
+      "origin": {
+        "logical": {
+          "act_number": "SYN-B",
+          "act_type": "RETIFICACAO",
+          "act_year": 2024,
+          "institution": "SYN-IF-A",
+          "scope": "SYN-SCOPE",
+          "temporal": "2024-01-02",
+          "version": "SYN-V1"
+        },
+        "observation_hash": "2ba98ede9aa2b5a8b87e347adcd03afd9f134c774c6770cb70a1afb6a6347a6b",
+        "observation_id": "SYN-OBS-B",
+        "observed_at": "2024-02-01T00:00:00+00:00",
+        "sha256": "78d4da0995a5c856767b501ff7663e991ea1a7a6cd69e31e4a58ad53bffc351d",
+        "source": "https://example.invalid/SYN-OBS-B"
+      },
+      "overlapping_candidates": [],
+      "publicReleaseAuthorized": false,
+      "quality": "QD06",
+      "relation_id": "SYN-REL-1",
+      "review_required": true,
+      "same_binary": false,
+      "same_binary_proves_relation": false,
+      "schema": "emi-document-relation-result.c0/1",
+      "scientific_approval": false,
+      "scientific_write": false,
+      "state": "PENDENTE_REVISAO",
+      "synthetic": true
+    },
+    "status": "REPLAY"
+  }
+}

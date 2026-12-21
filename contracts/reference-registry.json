@@ -1,0 +1,1830 @@
+{
+  "reference": {
+    "content_version": "0.0.0",
+    "schema_version": "1.0-rc11",
+    "version_id": "SYN-VERSION",
+    "reversal_checkpoint": "SYN-REVERSAL",
+    "environment": "SYNTHETIC",
+    "approval": "NOT_APPROVED"
+  },
+  "counts": {
+    "tables": 45,
+    "fields": 665,
+    "metrics": 85
+  },
+  "unique": {
+    "tables": 45,
+    "fields": 665,
+    "metrics": 85
+  },
+  "tables": {
+    "Documentos": {
+      "key": "id_documento",
+      "fields": [
+        {
+          "name": "id_documento",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "sigla_if_universo_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ids_processos_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "tipo_documental",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "numero_ato",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "versao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "data_ato_publicacao_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "data_consulta",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "acesso_leitura",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "localizador",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "limite_proxima_acao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "data_ato_publicacao_exata",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "precisao_data",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "id_instituicao",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "tipo_evento_data_normalizada",
+          "type": "texto",
+          "required": true
+        }
+      ]
+    },
+    "Evidencias": {
+      "key": "id_evidencia",
+      "fields": [
+        {
+          "name": "id_evidencia",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_processo",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "id_documento",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "campo",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "achado",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "localizador",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "situacao_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "data_consulta",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "ressalva",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "id_qualidade",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "nivel_documental_achado",
+          "type": "texto",
+          "required": false
+        }
+      ]
+    },
+    "Processos": {
+      "key": "id_processo",
+      "fields": [
+        {
+          "name": "id_processo",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "sigla_if_principal",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "sigla_if_participante",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ano_ingresso",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "tipo_selecao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "escopo",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "edital_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "mecanismo_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "criterios_informados",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "quantidade_vagas_emi_escopo",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "taxa_inscricao_brl",
+          "type": "numero",
+          "required": false
+        },
+        {
+          "name": "grau_evidencia",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "tipo_fonte",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "fonte_principal_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "fonte_complementar_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "data_consulta",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "pendencias_limites",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "nivel_documental",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "revisao_versao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ids_documentos_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "localizador_verificado",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "proxima_acao_documental",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "id_instituicao",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_instituicao_participante",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "id_mecanismo",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_processo_grupo",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_documento_principal",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "tipo_recorte",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ano_edital_confirmado",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "semestre_ingresso",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "natureza_vagas",
+          "type": "texto",
+          "required": false
+        }
+      ]
+    },
+    "Ofertas": {
+      "key": "id_oferta",
+      "fields": [
+        {
+          "name": "id_oferta",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_processo",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "sigla_if_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "campus_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "curso_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ano_ingresso",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "turno_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "duracao_anos",
+          "type": "numero",
+          "required": false
+        },
+        {
+          "name": "quantidade_vagas",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": true
+        },
+        {
+          "name": "data_consulta",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "situacao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "id_campus",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_curso",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_documento_url_candidato",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "ids_documentos_url_ambiguos",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "status_correspondencia_url",
+          "type": "texto",
+          "required": true
+        }
+      ]
+    },
+    "Campi": {
+      "key": "id_campus",
+      "fields": [
+        {
+          "name": "id_campus",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_instituicao",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "nome_observado",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "nome_oficial",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "denominacoes_alternativas",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "municipio",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "codigo_ibge",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "uf",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "regiao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "latitude",
+          "type": "numero",
+          "required": false
+        },
+        {
+          "name": "tipo_unidade",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "longitude",
+          "type": "numero",
+          "required": false
+        },
+        {
+          "name": "inicio_vigencia",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "fim_vigencia",
+          "type": "data",
+          "required": false
+        },
+        {
+          "name": "id_oferta_fonte",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "situacao_validacao",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "sigla_instituicao_original",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "situacao_institucional",
+          "type": "texto",
+          "required": false
+        }
+      ]
+    },
+    "Cursos": {
+      "key": "id_curso",
+      "fields": [
+        {
+          "name": "id_curso",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "denominacao_observada",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "denominacoes_alternativas",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "eixo_tecnologico",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "codigo_oficial",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "versao_cnct",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "situacao_correspondencia",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "id_oferta_fonte",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "observacoes",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "denominacao_padronizada",
+          "type": "texto",
+          "required": false
+        }
+      ]
+    },
+    "Cotas_modalidade": {
+      "key": "id_registro_cota",
+      "fields": [
+        {
+          "name": "id_registro_cota",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_oferta",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_modalidade",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "quantidade_vagas",
+          "type": "inteiro",
+          "required": false
+        },
+        {
+          "name": "id_qualidade",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_documento",
+          "type": "identificador",
+          "required": false
+        },
+        {
+          "name": "localizador_documental",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "fonte_url",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "vigencia",
+          "type": "texto",
+          "required": false
+        },
+        {
+          "name": "observacoes",
+          "type": "texto",
+          "required": false
+        }
+      ]
+    },
+    "Demanda_modalidade": {
+      "key": "id_demanda_modalidade",
+      "fields": [
+        {
+          "name": "id_demanda_modalidade",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_alvo",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "tipo_alvo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_recorte",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "id_instituicao",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "coorte",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_modalidade",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "rotulo_original",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "vagas_publicadas",
+          "type": "inteiro",
+          "required": true
+        },
+        {
+          "name": "candidatos_publicados",
+          "type": "inteiro",
+          "required": true
+        },
+        {
+          "name": "candidatos_por_vaga",
+          "type": "numero",
+          "required": false
+        },
+        {
+          "name": "universo_candidatos",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_documento",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "localizador",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_qualidade",
+          "type": "identificador",
+          "required": true
+        },
+        {
+          "name": "data_consulta",
+          "type": "data",
+          "required": true
+        }
+      ]
+    },
+    "Documento_relacao": {
+      "key": "id_relacao",
+      "fields": [
+        {
+          "name": "id_relacao",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_documento_origem",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_documento_destino",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "tipo_relacao",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "escopo_alteracao",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "fundamento_interno",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "nivel_confirmacao",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "limite",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "referencia_snapshot",
+          "type": "texto",
+          "required": true
+        }
+      ]
+    },
+    "Evidencia_alvo": {
+      "key": "id_vinculo",
+      "fields": [
+        {
+          "name": "id_vinculo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_evidencia",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "tabela_alvo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "id_alvo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "campo_tecnico",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "tipo_vinculo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "escopo",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "limite",
+          "type": "texto",
+          "required": true
+        },
+        {
+          "name": "referencia_snapshot",
+          "type": "texto",
+          "required": true
+        }
+      ]
+    }
+  },
+  "operators": [
+    "BLOQUEIO_FICHA_OFICIAL",
+    "EXIBIR_LITERAL",
+    "MEDIANA_OFERTAS",
+    "RAZAO_REGISTRO",
+    "RAZAO_SOMAS",
+    "SOMA_DISJUNTA"
+  ],
+  "metric_ids": [
+    "MT001",
+    "MT002",
+    "MT003",
+    "MT004",
+    "MT005",
+    "MT006",
+    "MT007",
+    "MT008",
+    "MT009",
+    "MT010",
+    "MT011",
+    "MT012",
+    "MT013",
+    "MT014",
+    "MT015",
+    "MT016",
+    "MT017",
+    "MT018",
+    "MT019",
+    "MT020",
+    "MT021",
+    "MT022",
+    "MT023",
+    "MT024",
+    "MT025",
+    "MT026",
+    "MT027",
+    "MT028",
+    "MT029",
+    "MT030",
+    "MT031",
+    "MT032",
+    "MT033",
+    "MT034",
+    "MT035",
+    "MT036",
+    "MT037",
+    "MT038",
+    "MT039",
+    "MT040",
+    "MT041",
+    "MT042",
+    "MT043",
+    "MT044",
+    "MT045",
+    "MT046",
+    "MT047",
+    "MT048",
+    "MT049",
+    "MT050",
+    "MT051",
+    "MT052",
+    "MT053",
+    "MT054",
+    "MT055",
+    "MT056",
+    "MT057",
+    "MT058",
+    "MT059",
+    "MT060",
+    "MT061",
+    "MT062",
+    "MT063",
+    "MT064",
+    "MT065",
+    "MT066",
+    "MT067",
+    "MT068",
+    "MT069",
+    "MT070",
+    "MT071",
+    "MT072",
+    "MT073",
+    "MT074",
+    "MT075",
+    "MT076",
+    "MT077",
+    "MT078",
+    "MT079",
+    "MT080",
+    "MT081",
+    "MT082",
+    "MT083",
+    "MT084",
+    "MT085"
+  ],
+  "gates": {
+    "PL001": "PENDENTE",
+    "PL002": "PENDENTE",
+    "PL003": "BLOQUEADO",
+    "PL004": "PENDENTE",
+    "PL005": "PENDENTE",
+    "PL006": "PENDENTE",
+    "PL007": "PENDENTE",
+    "PL008": "PENDENTE",
+    "PL009": "PENDENTE",
+    "PL010": "PENDENTE",
+    "PL011": "PENDENTE",
+    "PL012": "PENDENTE",
+    "PL013": "PENDENTE",
+    "PL014": "PENDENTE"
+  },
+  "limitations": [
+    "Synthetic compatibility profile; no empirical observations or live approval status.",
+    "The unit-conflict case is intentionally blocked in the test catalog.",
+    "No promotion, scientific write or scientific publication."
+  ],
+  "catalog_keys": {
+    "Leia-me": "—",
+    "Instituicoes": "id_instituicao",
+    "Processos": "id_processo",
+    "Ofertas": "id_oferta",
+    "Indicadores": "id_indicador",
+    "Dicionario": "id_campo",
+    "Documentos": "id_documento",
+    "Evidencias": "id_evidencia",
+    "Revisoes": "id_revisao",
+    "Casos": "id_caso",
+    "Cotas_oferta": "id_oferta",
+    "Regras": "id_processo",
+    "Preparacao": "id_preparacao",
+    "Demanda_resumo": "id_resumo",
+    "Historico": "id_historico",
+    "Demanda_historica": "id_demanda_historica",
+    "Referencia_2019": "id_referencia",
+    "Bibliografia": "id_bibliografia",
+    "Trajetoria": "id_trajetoria",
+    "Protocolo_coortes": "id_protocolo",
+    "Normativas": "id_normativa",
+    "Campi": "id_campus",
+    "Cursos": "id_curso",
+    "Mecanismos": "id_mecanismo",
+    "Processo_documento": "id_vinculo",
+    "Metricas": "id_metrica",
+    "Qualidade_dados": "id_qualidade",
+    "Modalidades_cotas": "id_modalidade",
+    "Cotas_modalidade": "id_registro_cota",
+    "Metodologia": "id_regra_metodologica",
+    "Validacao": "id_controle",
+    "Municipios_referencia": "codigo_ibge",
+    "Campi_INEP": "id_campus",
+    "Demanda_modalidade": "id_demanda_modalidade",
+    "Catalogo_tabelas": "id_tabela",
+    "Auditoria_integridade": "id_controle",
+    "Conciliacao_cotas": "id_controle",
+    "Revisao_documento": "id_vinculo",
+    "Documento_relacao": "id_relacao",
+    "Evidencia_alvo": "id_vinculo",
+    "Versoes": "id_versao",
+    "Governanca": "id_politica",
+    "Alteracoes": "id_alteracao",
+    "Controle_liberacao": "id_portao",
+    "Pontuacao_historica": "id_pontuacao_historica"
+  },
+  "metric_operators": {
+    "MT001": "SOMA_DISJUNTA",
+    "MT002": "EXIBIR_LITERAL",
+    "MT003": "SOMA_DISJUNTA",
+    "MT004": "SOMA_DISJUNTA",
+    "MT005": "SOMA_DISJUNTA",
+    "MT006": "SOMA_DISJUNTA",
+    "MT007": "SOMA_DISJUNTA",
+    "MT008": "SOMA_DISJUNTA",
+    "MT009": "SOMA_DISJUNTA",
+    "MT010": "SOMA_DISJUNTA",
+    "MT011": "SOMA_DISJUNTA",
+    "MT012": "SOMA_DISJUNTA",
+    "MT013": "EXIBIR_LITERAL",
+    "MT014": "RAZAO_SOMAS",
+    "MT015": "RAZAO_SOMAS",
+    "MT016": "RAZAO_SOMAS",
+    "MT017": "RAZAO_SOMAS",
+    "MT018": "RAZAO_SOMAS",
+    "MT019": "SOMA_DISJUNTA",
+    "MT020": "EXIBIR_LITERAL",
+    "MT021": "EXIBIR_LITERAL",
+    "MT022": "SOMA_DISJUNTA",
+    "MT023": "SOMA_DISJUNTA",
+    "MT024": "MEDIANA_OFERTAS",
+    "MT025": "RAZAO_REGISTRO",
+    "MT026": "BLOQUEIO_FICHA_OFICIAL",
+    "MT027": "BLOQUEIO_FICHA_OFICIAL",
+    "MT028": "BLOQUEIO_FICHA_OFICIAL",
+    "MT029": "BLOQUEIO_FICHA_OFICIAL",
+    "MT030": "BLOQUEIO_FICHA_OFICIAL",
+    "MT031": "RAZAO_SOMAS",
+    "MT032": "EXIBIR_LITERAL",
+    "MT033": "RAZAO_REGISTRO",
+    "MT034": "RAZAO_REGISTRO",
+    "MT035": "RAZAO_SOMAS",
+    "MT036": "RAZAO_SOMAS",
+    "MT037": "RAZAO_SOMAS",
+    "MT038": "RAZAO_SOMAS",
+    "MT039": "RAZAO_SOMAS",
+    "MT040": "RAZAO_REGISTRO",
+    "MT041": "RAZAO_REGISTRO",
+    "MT042": "SOMA_DISJUNTA",
+    "MT043": "EXIBIR_LITERAL",
+    "MT044": "EXIBIR_LITERAL",
+    "MT045": "EXIBIR_LITERAL",
+    "MT046": "EXIBIR_LITERAL",
+    "MT047": "EXIBIR_LITERAL",
+    "MT048": "EXIBIR_LITERAL",
+    "MT049": "EXIBIR_LITERAL",
+    "MT050": "EXIBIR_LITERAL",
+    "MT051": "EXIBIR_LITERAL",
+    "MT052": "EXIBIR_LITERAL",
+    "MT053": "EXIBIR_LITERAL",
+    "MT054": "EXIBIR_LITERAL",
+    "MT055": "EXIBIR_LITERAL",
+    "MT056": "EXIBIR_LITERAL",
+    "MT057": "EXIBIR_LITERAL",
+    "MT058": "EXIBIR_LITERAL",
+    "MT059": "EXIBIR_LITERAL",
+    "MT060": "EXIBIR_LITERAL",
+    "MT061": "EXIBIR_LITERAL",
+    "MT062": "RAZAO_SOMAS",
+    "MT063": "RAZAO_SOMAS",
+    "MT064": "RAZAO_SOMAS",
+    "MT065": "RAZAO_SOMAS",
+    "MT066": "EXIBIR_LITERAL",
+    "MT067": "RAZAO_REGISTRO",
+    "MT068": "RAZAO_SOMAS",
+    "MT069": "RAZAO_SOMAS",
+    "MT070": "RAZAO_SOMAS",
+    "MT071": "RAZAO_SOMAS",
+    "MT072": "RAZAO_SOMAS",
+    "MT073": "RAZAO_SOMAS",
+    "MT074": "EXIBIR_LITERAL",
+    "MT075": "EXIBIR_LITERAL",
+    "MT076": "EXIBIR_LITERAL",
+    "MT077": "EXIBIR_LITERAL",
+    "MT078": "EXIBIR_LITERAL",
+    "MT079": "EXIBIR_LITERAL",
+    "MT080": "EXIBIR_LITERAL",
+    "MT081": "EXIBIR_LITERAL",
+    "MT082": "EXIBIR_LITERAL",
+    "MT083": "RAZAO_REGISTRO",
+    "MT084": "RAZAO_REGISTRO",
+    "MT085": "EXIBIR_LITERAL"
+  },
+  "field_index": {
+    "Leia-me": [
+      "rotulo",
+      "valor"
+    ],
+    "Instituicoes": [
+      "sigla",
+      "uf",
+      "regiao",
+      "denominacao",
+      "evidencia_regular",
+      "modelos_localizados_original",
+      "ids_processos_original",
+      "fonte_legal_url",
+      "fonte_legal_complementar_url",
+      "observacao",
+      "nivel_documental_maximo_regular",
+      "registros_regulares_revistos_v0_6",
+      "cobertura_integral_ofertas",
+      "id_instituicao"
+    ],
+    "Processos": [
+      "id_processo",
+      "sigla_if_principal",
+      "sigla_if_participante",
+      "ano_ingresso",
+      "tipo_selecao",
+      "escopo",
+      "edital_original",
+      "mecanismo_original",
+      "criterios_informados",
+      "quantidade_vagas_emi_escopo",
+      "taxa_inscricao_brl",
+      "grau_evidencia",
+      "tipo_fonte",
+      "fonte_principal_url",
+      "fonte_complementar_url",
+      "data_consulta",
+      "pendencias_limites",
+      "nivel_documental",
+      "revisao_versao",
+      "ids_documentos_original",
+      "localizador_verificado",
+      "proxima_acao_documental",
+      "id_instituicao",
+      "id_instituicao_participante",
+      "id_mecanismo",
+      "id_processo_grupo",
+      "id_documento_principal",
+      "tipo_recorte",
+      "ano_edital_confirmado",
+      "semestre_ingresso",
+      "natureza_vagas"
+    ],
+    "Ofertas": [
+      "id_oferta",
+      "id_processo",
+      "sigla_if_original",
+      "campus_original",
+      "curso_original",
+      "ano_ingresso",
+      "turno_original",
+      "duracao_anos",
+      "quantidade_vagas",
+      "fonte_url",
+      "data_consulta",
+      "situacao",
+      "id_campus",
+      "id_curso",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Indicadores": [
+      "id_indicador",
+      "id_alvo",
+      "ano_ingresso",
+      "data_referencia",
+      "indicador_original",
+      "numerador",
+      "denominador",
+      "unidade_original",
+      "valor",
+      "definicao_universo",
+      "fonte_url",
+      "qualidade_limite",
+      "id_metrica",
+      "natureza_valor",
+      "unidade_analise",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Dicionario": [
+      "id_campo",
+      "tabela",
+      "nome_tecnico",
+      "nome_amigavel",
+      "cabecalho_original",
+      "cabecalho_atual",
+      "descricao",
+      "tipo_dado",
+      "formato",
+      "obrigatoriedade",
+      "valores_permitidos",
+      "unidade_medida",
+      "chave",
+      "tabela_relacionada",
+      "regra_validacao",
+      "regra_agregacao",
+      "tratamento_ausencia",
+      "origem",
+      "natureza_dado",
+      "divulgacao",
+      "observacoes",
+      "id_metrica_associada"
+    ],
+    "Documentos": [
+      "id_documento",
+      "sigla_if_universo_original",
+      "ids_processos_original",
+      "tipo_documental",
+      "numero_ato",
+      "versao",
+      "data_ato_publicacao_original",
+      "fonte_url",
+      "data_consulta",
+      "acesso_leitura",
+      "localizador",
+      "limite_proxima_acao",
+      "data_ato_publicacao_exata",
+      "precisao_data",
+      "id_instituicao",
+      "tipo_evento_data_normalizada"
+    ],
+    "Evidencias": [
+      "id_evidencia",
+      "id_processo",
+      "id_documento",
+      "campo",
+      "achado",
+      "localizador",
+      "situacao_original",
+      "fonte_url",
+      "data_consulta",
+      "ressalva",
+      "id_qualidade",
+      "nivel_documental_achado"
+    ],
+    "Revisoes": [
+      "referencia_original",
+      "sigla_if_universo_original",
+      "data_revisao",
+      "registro_anterior",
+      "registro_atualizado",
+      "justificativa",
+      "ids_documentos_original",
+      "id_revisao",
+      "id_processo_normalizado",
+      "tipo_alteracao",
+      "versao_esquema",
+      "versao_conteudo",
+      "backup_url"
+    ],
+    "Casos": [
+      "titulo_caso",
+      "ids_processos_original",
+      "evidencia_partida",
+      "questao_pesquisa",
+      "dados_necessarios",
+      "limite_controle",
+      "fonte_url",
+      "id_caso"
+    ],
+    "Cotas_oferta": [
+      "id_oferta",
+      "id_processo",
+      "sigla_if_original",
+      "campus_original",
+      "curso_original",
+      "ac",
+      "pcd_adicional",
+      "lb_ppi",
+      "lb_q",
+      "lb_pcd",
+      "lb_ep",
+      "li_ppi",
+      "li_q",
+      "li_pcd",
+      "li_ep",
+      "total_calculado",
+      "total_edital",
+      "diferenca",
+      "id_documento",
+      "localizador",
+      "fonte_url",
+      "ressalva",
+      "af",
+      "total_ep_triagem",
+      "total_lb_triagem",
+      "triagem_aritmetica",
+      "aa_oriundos_campo_ifpe",
+      "ci_indigena_ifpi",
+      "lb_ppiq_pcd_ifrs",
+      "lb_ppiq_ifrs",
+      "li_ppiq_pcd_ifrs",
+      "li_ppiq_ifrs",
+      "v_ara_psct_pb",
+      "aa_ifpa_exc_pcd"
+    ],
+    "Regras": [
+      "id_processo",
+      "sigla_if_original",
+      "tipo_selecao_original",
+      "mecanismo_original",
+      "taxa_inscricao_brl",
+      "idade_maxima_anos",
+      "quantidade_questoes",
+      "anos_ef_historico",
+      "disciplinas",
+      "nota_minima_exclusao",
+      "peso_entrevista_pct",
+      "peso_historico_pct",
+      "desempate",
+      "baixa_demanda",
+      "cotas_elegibilidade",
+      "ids_evidencias_original",
+      "limites",
+      "id_mecanismo"
+    ],
+    "Preparacao": [
+      "id_preparacao",
+      "escopo",
+      "programa",
+      "ano",
+      "quantidade_vagas_programa",
+      "carga_horaria_h",
+      "ajuda_mensal_brl",
+      "regra_ingresso",
+      "fonte_url",
+      "limites",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Demanda_resumo": [
+      "escopo",
+      "quantidade_ofertas_relatorio",
+      "quantidade_campi",
+      "vagas_conhecidas",
+      "inscricoes_contabilizadas",
+      "razao_geral",
+      "mediana_ofertas",
+      "razao_minima",
+      "razao_maxima",
+      "ofertas_razao_menor_2",
+      "ofertas_razao_menor_igual_1",
+      "fonte_url",
+      "limite",
+      "id_resumo",
+      "id_processo",
+      "tipo_inscricao_escopo",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Historico": [
+      "id_historico",
+      "sigla_if_epoca_original",
+      "campus_escopo",
+      "ingresso_intervalo_original",
+      "tipo_selecao_original",
+      "mecanismo_original",
+      "quantidade_vagas_escopo",
+      "taxa_inscricao_brl",
+      "tipo_fonte",
+      "ato_data_original",
+      "fonte_url",
+      "localizador_achado",
+      "limite_status",
+      "id_processo_referencia",
+      "proxima_acao",
+      "data_consulta",
+      "id_mecanismo",
+      "id_instituicao_historica",
+      "ano_ingresso_exato",
+      "semestre_ingresso_exato",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Demanda_historica": [
+      "id_demanda_historica",
+      "sigla_if_original",
+      "ano_relatorio",
+      "coorte_original",
+      "nivel",
+      "campus_unidade",
+      "vagas",
+      "inscritos",
+      "homologados",
+      "provas_realizadas",
+      "matriculas_acumuladas",
+      "inscritos_por_vaga",
+      "homologados_por_vaga",
+      "proporcao_homologacao",
+      "proporcao_presenca",
+      "fonte_url",
+      "localizador",
+      "limite_interpretacao",
+      "data_consulta",
+      "id_instituicao",
+      "ano_ingresso_exato",
+      "semestre_ingresso_exato",
+      "id_historico",
+      "id_documento",
+      "mecanismo_aplicavel",
+      "razao_cv_publicada",
+      "pontuacao_max_classificados",
+      "pontuacao_min_classificados",
+      "id_documento_pontuacao",
+      "inscritos_relatorio_prova",
+      "ausentes_prova",
+      "taxa_abstencao",
+      "presentes_calculados",
+      "campus_original",
+      "curso_original",
+      "turno_original",
+      "id_documento_url_candidato",
+      "ids_documentos_url_ambiguos",
+      "status_correspondencia_url"
+    ],
+    "Referencia_2019": [
+      "id_referencia",
+      "ano",
+      "categoria_original",
+      "quantidade_unidades",
+      "quantidade_vagas",
+      "proporcao_unidades",
+      "proporcao_vagas",
+      "referencia_pagina",
+      "fonte_url",
+      "escopo_limite"
+    ],
+    "Bibliografia": [
+      "id_bibliografia",
+      "autores",
+      "ano",
+      "titulo_tema",
+      "veiculo",
+      "nivel_leitura",
+      "recorte",
+      "contribuicao",
+      "limites_proxima_acao",
+      "fonte_url",
+      "localizador_observacao"
+    ],
+    "Trajetoria": [
+      "id_trajetoria",
+      "sigla_if_universo_original",
+      "unidade_escopo",
+      "curso_original",
+      "ano_periodo_original",
+      "coorte_original",
+      "grupo",
+      "mecanismo_original",
+      "tipo_dado",
+      "indicador_original",
+      "numerador",
+      "denominador",
+      "valor",
+      "unidade_original",
+      "id_documento",
+      "fonte_url",
+      "localizador",
+      "limite_interpretacao",
+      "data_consulta",
+      "id_metrica",
+      "natureza_valor",
+      "id_instituicao"
+    ],
+    "Protocolo_coortes": [
+      "id_protocolo",
+      "dimensao",
+      "definicao_desenho",
+      "fonte_responsavel",
+      "dados_necessarios",
+      "controle_metodologico",
+      "situacao"
+    ],
+    "Normativas": [
+      "id_normativa",
+      "ato_versao",
+      "dispositivo",
+      "objeto_comando",
+      "natureza",
+      "teste_questao",
+      "limite_cautela",
+      "qualidade_documental",
+      "fonte_url",
+      "ids_documentos_original"
+    ],
+    "Campi": [
+      "id_campus",
+      "id_instituicao",
+      "nome_observado",
+      "nome_oficial",
+      "denominacoes_alternativas",
+      "municipio",
+      "codigo_ibge",
+      "uf",
+      "regiao",
+      "latitude",
+      "tipo_unidade",
+      "longitude",
+      "inicio_vigencia",
+      "fim_vigencia",
+      "id_oferta_fonte",
+      "fonte_url",
+      "situacao_validacao",
+      "sigla_instituicao_original",
+      "situacao_institucional"
+    ],
+    "Cursos": [
+      "id_curso",
+      "denominacao_observada",
+      "denominacoes_alternativas",
+      "eixo_tecnologico",
+      "codigo_oficial",
+      "versao_cnct",
+      "situacao_correspondencia",
+      "id_oferta_fonte",
+      "fonte_url",
+      "observacoes",
+      "denominacao_padronizada"
+    ],
+    "Mecanismos": [
+      "id_mecanismo",
+      "familia",
+      "modalidade_especifica",
+      "rotulo_original",
+      "aplicacao",
+      "formato",
+      "carater_classificatorio",
+      "carater_eliminatorio",
+      "situacao_confirmacao",
+      "observacoes"
+    ],
+    "Processo_documento": [
+      "id_vinculo",
+      "id_processo",
+      "id_documento",
+      "origem_vinculo",
+      "limite"
+    ],
+    "Metricas": [
+      "id_metrica",
+      "nome",
+      "unidade",
+      "dimensao",
+      "definicao_metodologica",
+      "numerador",
+      "denominador",
+      "formula_conceitual",
+      "universo_unidade_analise",
+      "regra_agregacao",
+      "ponderacao",
+      "fonte_metodologica",
+      "restricoes_comparabilidade",
+      "situacao",
+      "chave_analitica",
+      "operador_analitico",
+      "fonte_operacional",
+      "unidade_contagem",
+      "requisito_denominador",
+      "modo_escopo",
+      "chaves_compatibilidade",
+      "politica_ausencia",
+      "politica_qualidade",
+      "natureza_referencia",
+      "limite_inferencia"
+    ],
+    "Qualidade_dados": [
+      "id_qualidade",
+      "situacao",
+      "definicao",
+      "tratamento_numerico"
+    ],
+    "Modalidades_cotas": [
+      "id_modalidade",
+      "codigo_padrao",
+      "denominacao",
+      "rotulo_original",
+      "elegibilidade",
+      "escola_publica",
+      "renda",
+      "pertencimento_etnico_racial",
+      "pcd",
+      "especificidade",
+      "natureza",
+      "fundamento_normativo",
+      "ids_documentos",
+      "vigencia",
+      "regra_agregacao",
+      "observacoes"
+    ],
+    "Cotas_modalidade": [
+      "id_registro_cota",
+      "id_oferta",
+      "id_modalidade",
+      "quantidade_vagas",
+      "id_qualidade",
+      "id_documento",
+      "localizador_documental",
+      "fonte_url",
+      "vigencia",
+      "observacoes"
+    ],
+    "Metodologia": [
+      "id_regra_metodologica",
+      "tema_original",
+      "definicao_regra_original",
+      "exemplo_cautela_original",
+      "situacao"
+    ],
+    "Validacao": [
+      "id_controle",
+      "grupo",
+      "natureza",
+      "tabela",
+      "teste",
+      "resultado_atual",
+      "referencia_inicial",
+      "criterio_esperado",
+      "status",
+      "unidade",
+      "interpretacao",
+      "proxima_acao",
+      "tipo_verificacao"
+    ],
+    "Municipios_referencia": [
+      "codigo_ibge",
+      "municipio",
+      "uf",
+      "latitude_referencia_municipal",
+      "longitude_referencia_municipal",
+      "unidades_no_cadastro",
+      "tipo_referencia",
+      "id_documento",
+      "data_consulta",
+      "situacao_validacao"
+    ],
+    "Campi_INEP": [
+      "id_campus",
+      "codigo_escola_inep_referenciado",
+      "geo_id",
+      "latitude_geo",
+      "longitude_geo",
+      "localizacao_inep_original",
+      "classe_ghsl_original",
+      "situacao_vinculo",
+      "comparacao_ponto_previo_km",
+      "situacao_coordenada",
+      "id_documento",
+      "data_consulta",
+      "observacao"
+    ],
+    "Demanda_modalidade": [
+      "id_demanda_modalidade",
+      "id_alvo",
+      "tipo_alvo",
+      "id_recorte",
+      "id_instituicao",
+      "coorte",
+      "id_modalidade",
+      "rotulo_original",
+      "vagas_publicadas",
+      "candidatos_publicados",
+      "candidatos_por_vaga",
+      "universo_candidatos",
+      "id_documento",
+      "localizador",
+      "id_qualidade",
+      "data_consulta"
+    ],
+    "Catalogo_tabelas": [
+      "id_tabela",
+      "nome_aba",
+      "camada",
+      "granularidade",
+      "chave_primaria",
+      "dependencias",
+      "natureza",
+      "fonte_canonica",
+      "regra_agregacao",
+      "uso_webapp",
+      "situacao",
+      "campos_rc8",
+      "chaves_preenchidas_rc8",
+      "duplicidades_chave_rc8",
+      "campos_sem_dicionario_rc8",
+      "nota_auditoria",
+      "referencia_auditoria"
+    ],
+    "Auditoria_integridade": [
+      "id_controle",
+      "tipo_controle",
+      "tabela_origem",
+      "campo_origem",
+      "tabela_destino",
+      "campo_destino",
+      "cardinalidade",
+      "obrigatoriedade",
+      "criterio",
+      "registros_examinados",
+      "ausentes_ou_nao_aplicaveis",
+      "validos",
+      "inconsistentes",
+      "status_snapshot",
+      "exemplos",
+      "interpretacao",
+      "referencia_snapshot"
+    ],
+    "Conciliacao_cotas": [
+      "id_controle",
+      "grupo",
+      "escopo",
+      "indicador",
+      "resultado",
+      "referencia",
+      "tipo_referencia",
+      "unidade",
+      "status_snapshot",
+      "criterio",
+      "fonte_interna",
+      "interpretacao",
+      "referencia_snapshot"
+    ],
+    "Revisao_documento": [
+      "id_vinculo",
+      "id_revisao",
+      "id_documento",
+      "tipo_vinculo",
+      "origem_vinculo",
+      "limite",
+      "referencia_snapshot"
+    ],
+    "Documento_relacao": [
+      "id_relacao",
+      "id_documento_origem",
+      "id_documento_destino",
+      "tipo_relacao",
+      "escopo_alteracao",
+      "fundamento_interno",
+      "nivel_confirmacao",
+      "limite",
+      "referencia_snapshot"
+    ],
+    "Evidencia_alvo": [
+      "id_vinculo",
+      "id_evidencia",
+      "tabela_alvo",
+      "id_alvo",
+      "campo_tecnico",
+      "tipo_vinculo",
+      "escopo",
+      "limite",
+      "referencia_snapshot"
+    ],
+    "Versoes": [
+      "id_versao",
+      "ambiente",
+      "papel_registro",
+      "versao_conteudo",
+      "versao_esquema",
+      "versao_aplicacao",
+      "id_arquivo",
+      "url_arquivo",
+      "id_versao_anterior",
+      "id_checkpoint_reversao",
+      "situacao",
+      "data_registro_iso",
+      "etapa",
+      "situacao_aprovacao",
+      "evidencia_verificacao",
+      "ressalva",
+      "papel_responsavel"
+    ],
+    "Governanca": [
+      "id_politica",
+      "eixo",
+      "regra_operacional",
+      "papel_executor",
+      "papel_revisor",
+      "disparo",
+      "evidencia_exigida",
+      "escopo",
+      "estado_implementacao",
+      "etapa_dependente",
+      "limite"
+    ],
+    "Alteracoes": [
+      "id_alteracao",
+      "id_versao",
+      "id_revisao",
+      "data_evento_iso",
+      "granularidade",
+      "tabela_alvo",
+      "id_alvo",
+      "campo_tecnico",
+      "operacao",
+      "tipo_valor_anterior",
+      "valor_anterior",
+      "tipo_valor_novo",
+      "valor_novo",
+      "fundamento",
+      "justificativa",
+      "situacao"
+    ],
+    "Controle_liberacao": [
+      "id_portao",
+      "id_versao",
+      "etapa",
+      "requisito",
+      "bloqueante",
+      "tipo_verificacao",
+      "papel_responsavel",
+      "criterio_aceite",
+      "evidencia",
+      "status_verificacao",
+      "dependencia",
+      "ressalva"
+    ],
+    "Pontuacao_historica": [
+      "id_pontuacao_historica",
+      "id_demanda_historica",
+      "id_documento",
+      "escopo_modalidade",
+      "codigo_modalidade_original",
+      "codigo_indice_original",
+      "rotulo_modalidade_original",
+      "id_modalidade",
+      "populacao_publicada",
+      "pontuacao_maxima",
+      "pontuacao_minima",
+      "literal_maxima",
+      "literal_minima",
+      "status_valor",
+      "escala_maxima_confirmada",
+      "localizador",
+      "data_consulta",
+      "origem_registro",
+      "status_visual",
+      "limite_interpretacao",
+      "restricao_divulgacao"
+    ]
+  },
+  "physical_header_count": 150
+}

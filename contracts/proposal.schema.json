@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:emi:imp01:proposal:draft1",
+  "type": "object",
+  "properties": {
+    "contract": {
+      "const": "emi.proposal.v1-draft"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "classification": {
+      "const": "C0"
+    },
+    "canApply": {
+      "const": false
+    },
+    "proposal_id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "table": {
+          "enum": [
+            "Documentos",
+            "Evidencias",
+            "Processos",
+            "Ofertas",
+            "Campi",
+            "Cursos",
+            "Cotas_modalidade",
+            "Demanda_modalidade",
+            "Documento_relacao",
+            "Evidencia_alvo"
+          ]
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      },
+      "required": [
+        "table",
+        "record_id",
+        "field"
+      ],
+      "additionalProperties": false
+    },
+    "operation": {
+      "enum": [
+        "CREATE_CANDIDATE",
+        "UPDATE_CANDIDATE"
+      ]
+    },
+    "before": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "after": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+      },
+      "maxItems": 25,
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "status": {
+      "const": "PENDING_REVIEW"
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "content_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "schema_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "version_id": {
+          "type": "string",
+          "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+        },
+        "reversal_checkpoint": {
+          "type": "string",
+          "pattern": "^SYN-[A-Z0-9][A-Z0-9-]{0,63}$"
+        },
+        "environment": {
+          "const": "SYNTHETIC"
+        },
+        "approval": {
+          "const": "NOT_APPROVED"
+        },
+        "registry_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "content_version",
+        "schema_version",
+        "version_id",
+        "reversal_checkpoint",
+        "environment",
+        "approval",
+        "registry_digest"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "contract",
+    "synthetic",
+    "classification",
+    "canApply",
+    "proposal_id",
+    "target",
+    "operation",
+    "before",
+    "after",
+    "evidence_ids",
+    "status",
+    "reference"
+  ],
+  "additionalProperties": false
+}
